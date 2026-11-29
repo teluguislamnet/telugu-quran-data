@@ -22,5 +22,28 @@
     {"text":"దైవప్రవక్త (సల్లల్లాహు అలైహి వ సల్లం)గారు, ఆయన ప్రియసహచరులు (రజి) కూడా ఈ ఆయతు వచ్చినప్పుడు సజ్దా (సాష్టాంగప్రణామం) చేసేవారని హదీసుల ద్వారా రూఢీ అవుతోంది."},
     {"text":"అంటే – విశ్వసించాల్సింది పోయి దానిని త్రోసిపుచ్చుతున్నారు."},
     {"text":"అంటే వారు రహస్యంగా చేసే పనులు, వారు తమ ఆంతర్యాల్లో దాచిపెట్టే ధిక్కారవైఖరి – ఏదీ అల్లాహ్కు తెలియకుండా లేదు."}
-  ]
+  ],
+  "positions": {
+    "1": {"ayah":1,"end":true,"method":"end"},
+    "2": {"ayah":2,"after":"ఆజ్ఞను వింటుంది.","method":"punct"},
+    "3": {"ayah":2,"end":true,"method":"end"},
+    "4": {"ayah":3,"end":true,"method":"end"},
+    "5": {"ayah":4,"end":true,"method":"end"},
+    "6": {"ayah":5,"after":"(ఖచ్చితంగా) వింటుంది.","method":"punct"},
+    "7": {"ayah":6,"end":true,"method":"end"},
+    "8": {"ayah":8,"end":true,"method":"end"},
+    "9": {"ayah":9,"end":true,"method":"end"},
+    "10": {"ayah":11,"end":true,"method":"end"},
+    "11": {"ayah":13,"end":true,"method":"end"},
+    "12": {"ayah":14,"end":true,"method":"end"},
+    "13": {"ayah":15,"after":"ఎందుకు పోడు?!","method":"punct"},
+    "14": {"ayah":15,"end":true,"method":"end"},
+    "15": {"ayah":16,"end":true,"method":"end"},
+    "16": {"ayah":17,"end":true,"method":"end"},
+    "17": {"ayah":18,"after":"పూర్ణచంద్రుని తోడు!","method":"punct"},
+    "18": {"ayah":19,"end":true,"method":"end"},
+    "19": {"ayah":21,"end":true,"method":"end"},
+    "20": {"ayah":22,"end":true,"method":"end"},
+    "21": {"ayah":23,"end":true,"method":"end"}
+  }
 }

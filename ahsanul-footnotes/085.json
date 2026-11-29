@@ -16,5 +16,21 @@
     {"text":"అంటే – వారిపై నా తరఫున శిక్ష విధించబడినప్పుడు, నేను వారిని చాలా కఠినంగా పట్టుకున్నాను. ఆ సమయంలో వాళ్లను ఎవరూ ఆదుకోలేకపోయారు."},
     {"text":"వాళ్లు ధిక్కరించి బాపుకునేదేమీ లేదు. ఈ ధిక్కారానికి శిక్ష ఎలాగూ తప్పదు."},
     {"text":"అక్కడ దైవదూతలు దాన్ని కంటికి రెప్పలా కాపాడుతున్నారు. అందులో ఎలాంటి మార్పులు చేర్పులకు ఆస్కారం ఉండదు."}
-  ]
+  ],
+  "positions": {
+    "2": {"ayah":1,"end":true,"method":"end"},
+    "3": {"ayah":2,"end":true,"method":"end"},
+    "4": {"ayah":3,"end":true,"method":"end"},
+    "5": {"ayah":4,"end":true,"method":"end"},
+    "6": {"ayah":5,"end":true,"method":"end"},
+    "7": {"ayah":7,"end":true,"method":"end"},
+    "8": {"ayah":8,"after":"మరొకటి కాదు.","method":"punct"},
+    "9": {"ayah":12,"end":true,"method":"end"},
+    "10": {"ayah":13,"end":true,"method":"end"},
+    "11": {"ayah":15,"end":true,"method":"end"},
+    "12": {"ayah":16,"end":true,"method":"end"},
+    "13": {"ayah":17,"end":true,"method":"end"},
+    "14": {"ayah":20,"end":true,"method":"end"},
+    "15": {"ayah":22,"end":true,"method":"end"}
+  }
 }

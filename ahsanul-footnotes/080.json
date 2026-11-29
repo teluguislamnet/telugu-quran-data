@@ -29,5 +29,34 @@
     {"text":"ఇవి విశ్వాసుల, సజ్జనుల ముఖాలు. వారి కర్మల పత్రాలు వారి కుడిచేతికి ఇవ్వ బడతాయి. తద్వారా వారు తమ పరలోక సాఫల్యాన్ని ఊహిస్తారు. అంతే! వారి మొహాలు దేదీప్యమానం అవుతాయి. ఆనందంతో విప్పారుతాయి."},
     {"text":"అవమానంతో అవిశ్వాసుల ముఖాలు పాలిపోతాయి. ఒకవైపు శిక్షాభయం, మరోవైపు నిరాశకూడా వారిని చుట్టుముడుతుంది. పుట్టెడు దుఃఖంతో విలపిస్తూ ఉంటారు. ఆ విషాదఛాయలన్నీ వారి మొహాలపై తొంగిచూస్తూ ఉండటం వల్ల అవి నల్లగా తయారవుతాయి."},
     {"text":"అంటే – వారు దైవాన్ని, దైవప్రవక్తలను, పరలోక జీవితాన్ని త్రోసిపుచ్చటంతో పాటు, మంచిపనులను కూడా విడనాడేవారు. పైగా దుర్మార్గానికి, దౌష్ట్యానికి పాల్పడేవారు."}
-  ]
+  ],
+  "positions": {
+    "2": {"ayah":2,"end":true,"method":"end"},
+    "3": {"ayah":3,"end":true,"method":"end"},
+    "4": {"ayah":5,"end":true,"method":"end"},
+    "5": {"ayah":6,"end":true,"method":"end"},
+    "6": {"ayah":7,"end":true,"method":"end"},
+    "7": {"ayah":8,"end":true,"method":"end"},
+    "8": {"ayah":9,"end":true,"method":"end"},
+    "9": {"ayah":10,"end":true,"method":"end"},
+    "10": {"ayah":11,"after":"సరైనది కాదు.","method":"punct"},
+    "11": {"ayah":12,"end":true,"method":"end"},
+    "12": {"ayah":13,"end":true,"method":"end"},
+    "13": {"ayah":14,"end":true,"method":"end"},
+    "14": {"ayah":15,"after":") చేతుల్లో","method":"words"},
+    "15": {"ayah":16,"end":true,"method":"end"},
+    "16": {"ayah":17,"end":true,"method":"end"},
+    "17": {"ayah":19,"after":"(నే కదా!)","method":"punct"},
+    "18": {"ayah":19,"end":true,"method":"end"},
+    "19": {"ayah":20,"end":true,"method":"end"},
+    "20": {"ayah":21,"end":true,"method":"end"},
+    "21": {"ayah":23,"after":"ఎంతమాత్రం కాదు.","method":"punct"},
+    "22": {"ayah":24,"end":true,"method":"end"},
+    "23": {"ayah":31,"end":true,"method":"end"},
+    "24": {"ayah":33,"after":"ప్రళయం) వచ్చినప్పుడు","method":"words"},
+    "25": {"ayah":37,"end":true,"method":"end"},
+    "26": {"ayah":39,"end":true,"method":"end"},
+    "27": {"ayah":41,"end":true,"method":"end"},
+    "28": {"ayah":42,"end":true,"method":"end"}
+  }
 }

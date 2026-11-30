@@ -592,9 +592,9 @@
    "sha256": "549418460e6acba4103a99a4de91a0e9ff09b27d8006ce196bb94a5cded6708d"
   },
   "english-hilali-khan.json": {
-   "version": 1,
-   "size": 1657505,
-   "sha256": "f15a4a7dbcd6386404893437c0b8a11beceba35956927af8c4aa57c6d999e645"
+   "version": 2,
+   "size": 1672251,
+   "sha256": "46eff1ff90c5fc09601ce4cd864de435ef6448c2c67b980f76bc93069e211c59"
   }
  }
 }

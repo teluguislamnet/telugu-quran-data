@@ -176,7 +176,7 @@
     "46": {"ayah":20,"after":"వారు భావిస్తున్నారు.","method":"punct"},
     "47": {"ayah":20,"after":"ఉంటే బావుండేదే’","method":"punct"},
     "48": {"ayah":20,"end":true,"method":"end"},
-    "49": {"ayah":21,"after":"అల్లాహ్‌ పట్ల","method":"dp"},
+    "49": {"ayah":21,"after":"ఆదర్శం ఉంది","method":"manual"},
     "50": {"ayah":21,"end":true,"method":"end"},
     "51": {"ayah":22,"after":"చెప్పింది నిజమే.”","method":"punct"},
     "52": {"ayah":22,"end":true,"method":"end"},

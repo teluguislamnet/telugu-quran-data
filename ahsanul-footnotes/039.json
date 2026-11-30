@@ -205,7 +205,7 @@
     "80": {"ayah":48,"end":true,"method":"end"},
     "81": {"ayah":49,"after":"కోసం) మొరపెట్టుకోసాగుతాడు.","method":"punct"},
     "82": {"ayah":49,"after":"నాకు ఇవ్వబడింద”ని","method":"words"},
-    "83": {"ayah":49,"after":"వాస్తవానికి అదొక","method":"dp"},
+    "83": {"ayah":49,"after":"అదొక పరీక్ష.","method":"manual"},
     "84": {"ayah":49,"end":true,"method":"end"},
     "85": {"ayah":50,"end":true,"method":"end"},
     "86": {"ayah":51,"after":"దురాగతాల దుష్ఫలితాలన్నీ","method":"dp"},

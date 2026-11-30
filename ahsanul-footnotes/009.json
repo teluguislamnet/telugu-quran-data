@@ -244,7 +244,7 @@
     "38": {"ayah":28,"after":"కూడా రాకూడదు.","method":"punct"},
     "39": {"ayah":28,"after":"సంపన్నులుగా చేస్తాడు.","method":"punct"},
     "40": {"ayah":29,"after":"స్వహస్తాలతో జిజ్‌యా","method":"words"},
-    "41": {"ayah":31,"after":"మసీహ్‌ను కూడా","method":"dp"},
+    "41": {"ayah":31,"after":"ప్రభువులుగా చేసుకున్నారు","method":"manual"},
     "42": {"ayah":32,"after":"సహించరానిదైనా సరే","method":"words"},
     "43": {"ayah":33,"end":true,"method":"end"},
     "44": {"ayah":34,"after":"నుంచి ఆపుతున్నారు.","method":"punct"},

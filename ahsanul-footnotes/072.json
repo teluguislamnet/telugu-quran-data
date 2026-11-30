@@ -63,7 +63,7 @@
     "23": {"ayah":19,"end":true,"method":"end"},
     "24": {"ayah":20,"after":"ఎవరినీ చేర్చను”","method":"punct"},
     "25": {"ayah":21,"after":"నాకు లేదు”","method":"punct"},
-    "26": {"ayah":22,"after":"రక్షించలేరు. నేను","method":"dp"},
+    "26": {"ayah":22,"after":"రక్షించలేరు.","method":"manual"},
     "27": {"ayah":23,"after":"(ప్రజలకు) అందజేయటమే.","method":"punct"},
     "28": {"ayah":24,"after":"వారు చూసుకున్నప్పుడు,","method":"punct"},
     "29": {"ayah":24,"after":"తక్కువగా ఉందో","method":"words"},

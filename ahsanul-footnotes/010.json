@@ -268,7 +268,7 @@
     "109": {"ayah":74,"after":"నిదర్శనాలను తీసుకువచ్చారు.","method":"punct"},
     "110": {"ayah":74,"after":"అన్నది జరగనేలేదు.","method":"punct"},
     "111": {"ayah":74,"end":true,"method":"end"},
-    "112": {"ayah":75,"after":"హారూనును ఫిరౌను","method":"dp"},
+    "112": {"ayah":75,"after":"మూసాను, హారూనును","method":"manual"},
     "113": {"ayah":75,"after":"మా సూచనలను","method":"words"},
     "114": {"ayah":75,"end":true,"method":"end"},
     "115": {"ayah":76,"end":true,"method":"end"},

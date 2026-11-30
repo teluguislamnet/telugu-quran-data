@@ -177,7 +177,7 @@
     "74": {"ayah":50,"after":"సందేహానికి తావులేదు.","method":"punct"},
     "75": {"ayah":51,"end":true,"method":"end"},
     "76": {"ayah":52,"after":"మృతులకు వినిపించలేవు.","method":"punct"},
-    "77": {"ayah":52,"after":"వెళ్ళిపోయే చెవిటి","method":"words"},
+    "77": {"ayah":52,"after":"వెళ్ళిపోయే","method":"manual"},
     "78": {"ayah":52,"after":"వారికి కూడా","method":"words"},
     "79": {"ayah":53,"after":"సన్మార్గానికి తేలేవు.","method":"punct"},
     "80": {"ayah":53,"after":"సందేశాన్ని) వినిపించగలవు.","method":"punct"},

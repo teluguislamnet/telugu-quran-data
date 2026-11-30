@@ -175,7 +175,7 @@
     "62": {"ayah":54,"end":true,"method":"end"},
     "63": {"ayah":60,"end":true,"method":"end"},
     "64": {"ayah":62,"after":"భారం వేయము.","method":"punct"},
-    "65": {"ayah":63,"after":"(చెడు) చేష్టలుకూడా","method":"dp"},
+    "65": {"ayah":63,"after":"(చెడు) చేష్టలు","method":"manual"},
     "66": {"ayah":64,"after":"శిక్షగా పట్టుకున్నప్పుడు,","method":"punct"},
     "67": {"ayah":65,"end":true,"method":"end"},
     "68": {"ayah":66,"after":"చదివి వినిపించబడేవి.","method":"punct"},

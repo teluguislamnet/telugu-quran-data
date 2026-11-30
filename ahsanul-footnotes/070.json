@@ -59,7 +59,7 @@
     "22": {"ayah":37,"end":true,"method":"end"},
     "23": {"ayah":39,"end":true,"method":"punct"},
     "24": {"ayah":39,"end":true,"method":"end"},
-    "25": {"ayah":40,"after":"పడమరల ప్రభువుపై","method":"dp"},
+    "25": {"ayah":40,"after":"పడమరల","method":"manual"},
     "26": {"ayah":41,"after":"(శక్తిగల వార)ము.","method":"punct"},
     "27": {"ayah":41,"end":true,"method":"end"},
     "28": {"ayah":42,"after":"పడి ఉండనివ్వు.","method":"punct"},

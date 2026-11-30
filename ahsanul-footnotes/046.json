@@ -85,7 +85,7 @@
     "23": {"ayah":17,"after":"పసలేని గాధలు”","method":"punct"},
     "24": {"ayah":18,"after":"రూఢీ అయింది.","method":"punct"},
     "25": {"ayah":18,"after":"కూడా చేరిపోతారు.","method":"punct"},
-    "26": {"ayah":19,"after":"ప్రతిఫలం లభించటానికి","method":"dp"},
+    "26": {"ayah":19,"after":"తరగతులు లభిస్తాయి","method":"manual"},
     "27": {"ayah":19,"end":true,"method":"end"},
     "28": {"ayah":20,"after":"తీసుకురాబడిన రోజున","method":"words"},
     "29": {"ayah":20,"after":"అక్కడే అనుభవించారు.","method":"punct"},

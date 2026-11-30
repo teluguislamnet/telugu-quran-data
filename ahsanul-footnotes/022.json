@@ -132,7 +132,7 @@
     "17": {"ayah":17,"after":"తప్పకుండా తీర్పుచేస్తాడు.","method":"punct"},
     "18": {"ayah":17,"end":true,"method":"end"},
     "19": {"ayah":18,"after":"వృక్షాలు, జంతువులు,","method":"punct"},
-    "20": {"ayah":18,"after":"మంది మనుషులుకూడా","method":"dp"},
+    "20": {"ayah":18,"after":"చాలా మంది మనుషులు","method":"manual"},
     "21": {"ayah":18,"after":"మంది ఉన్నారు.","method":"punct"},
     "22": {"ayah":18,"after":"ఎవరూ ఆదరించరు.","method":"punct"},
     "23": {"ayah":19,"after":"విషయంలో గొడవపడతారు.","method":"punct"},

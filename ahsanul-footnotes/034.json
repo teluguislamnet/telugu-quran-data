@@ -182,7 +182,7 @@
     "80": {"ayah":43,"after":"“ఈ వ్యక్తి","method":"words"},
     "81": {"ayah":43,"after":"కల్పిత అబద్ధం”","method":"punct"},
     "82": {"ayah":43,"after":"మరేమీ కాదు”","method":"punct"},
-    "83": {"ayah":44,"after":"వద్దకు పంపటం","method":"dp"},
+    "83": {"ayah":44,"after":"వారి వద్దకు","method":"manual"},
     "84": {"ayah":45,"end":true,"method":"end"},
     "85": {"ayah":46,"after":"ఎలాంటి ఉన్మాదంలేదు,","method":"punct"},
     "86": {"ayah":46,"after":"మిమ్మల్ని హెచ్చరిస్తున్నాడు”","method":"punct"},

@@ -152,7 +152,7 @@
     "52": {"ayah":48,"end":true,"method":"end"},
     "53": {"ayah":49,"after":"“ఓ మాంత్రికుడా!","method":"punct"},
     "54": {"ayah":49,"after":"వాగ్దానం చేసివున్న","method":"dp"},
-    "55": {"ayah":49,"after":"మా కొరకుకాస్త","method":"dp"},
+    "55": {"ayah":49,"after":"మా కొరకు","method":"manual"},
     "56": {"ayah":49,"end":true,"method":"end"},
     "57": {"ayah":51,"after":"ఇలా అన్నాడు","method":"words"},
     "58": {"ayah":51,"after":"క్రింద ప్రవహిస్తున్నాయి.","method":"punct"},

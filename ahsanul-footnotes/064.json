@@ -55,7 +55,7 @@
     "12": {"ayah":6,"after":"(సత్యాన్ని) తిరస్కరించారు.","method":"punct"},
     "13": {"ayah":6,"after":"ముఖాలు త్రిప్పుకున్నారు.","method":"punct"},
     "14": {"ayah":6,"after":"వారిని పట్టించుకోలేదు.","method":"punct"},
-    "15": {"ayah":6,"after":"నిరపేక్షాపరుడు. అన్ని","method":"dp"},
+    "15": {"ayah":6,"after":"నిరపేక్షాపరుడు.","method":"manual"},
     "16": {"ayah":6,"end":true,"method":"end"},
     "17": {"ayah":7,"after":"అవిశ్వాసులు తలపోస్తున్నారు.","method":"punct"},
     "18": {"ayah":7,"after":"మళ్ళి లేపబడతారు.","method":"punct"},

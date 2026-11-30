@@ -254,7 +254,7 @@
     "97": {"ayah":53,"end":true,"method":"end"},
     "98": {"ayah":54,"end":true,"method":"end"},
     "99": {"ayah":55,"after":"పొరపాట్ల క్షమాపణకై","method":"dp"},
-    "100": {"ayah":55,"after":"సమయంలోనూ నీ","method":"dp"},
+    "100": {"ayah":55,"after":"ప్రభాత సమయంలోనూ","method":"manual"},
     "101": {"ayah":56,"after":"లక్ష్యాన్ని) చేరుకోలేరు.","method":"punct"},
     "102": {"ayah":57,"end":true,"method":"end"},
     "103": {"ayah":58,"after":"(సమానులు కాజాలరు).","method":"punct"},

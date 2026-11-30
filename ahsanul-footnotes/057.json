@@ -75,7 +75,7 @@
     "5": {"ayah":4,"after":"భూమి లోపలికి","method":"dp"},
     "6": {"ayah":4,"after":"లోపలికి పోయేదీ,","method":"punct"},
     "7": {"ayah":4,"after":"నుంచి బయల్పడేదీ,","method":"punct"},
-    "8": {"ayah":4,"after":"మరందులోకి ఎక్కిపోయేదీ","method":"approx","review":true},
+    "8": {"ayah":4,"after":"మరందులోకి ఎక్కిపోయేదీ","method":"manual"},
     "9": {"ayah":4,"after":"మీతోనే ఉంటాడు.","method":"punct"},
     "10": {"ayah":6,"after":"పగటిలోనికి ప్రవేశింపజేస్తున్నాడు,","method":"punct"},
     "11": {"ayah":7,"after":"చేశాడో అందులో","method":"dp"},

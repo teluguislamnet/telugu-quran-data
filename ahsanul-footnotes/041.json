@@ -105,7 +105,7 @@
   ],
   "positions": {
     "2": {"ayah":3,"after":"విపులంగా వివరించబడ్డాయి.","method":"punct"},
-    "3": {"ayah":3,"after":"అరబీలో ఉన్న","method":"approx","review":true},
+    "3": {"ayah":3,"after":"జ్ఞానమున్న జనుల కోసం","method":"manual"},
     "4": {"ayah":3,"after":"ఖుర్‌ఆన్‌ ఇది","method":"words"},
     "5": {"ayah":4,"after":"చేసేది కూడా.","method":"punct"},
     "6": {"ayah":4,"end":true,"method":"end"},

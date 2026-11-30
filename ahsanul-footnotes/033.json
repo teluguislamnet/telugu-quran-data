@@ -151,7 +151,7 @@
     "21": {"ayah":7,"after":"వాగ్దానం తీసుకున్నాము","occurrence":2,"method":"words"},
     "22": {"ayah":8,"after":"గురించి ప్రశ్నించటానికి.","method":"punct"},
     "23": {"ayah":9,"after":"సైన్యాలను పంపాము.","method":"punct"},
-    "24": {"ayah":10,"end":true,"method":"approx","review":true},
+    "24": {"ayah":10,"after":"దండెత్తి వచ్చినప్పుడు","method":"manual"},
     "25": {"ayah":10,"end":true,"method":"end"},
     "26": {"ayah":11,"end":true,"method":"end"},
     "27": {"ayah":12,"after":"మరేమీ కాదు”","method":"punct"},

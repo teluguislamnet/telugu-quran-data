@@ -126,7 +126,7 @@
     "44": {"ayah":23,"end":true,"method":"end"},
     "45": {"ayah":25,"after":"పండ్లను ఇస్తోంది.","method":"punct"},
     "46": {"ayah":26,"end":true,"method":"end"},
-    "47": {"ayah":27,"after":"జీవితంలోనూ, పరలోకంలోనూ","method":"approx","review":true},
+    "47": {"ayah":27,"after":"నిలకడను ప్రసాదిస్తాడు.","method":"manual"},
     "48": {"ayah":28,"after":"కుహరంలోనికి దించిన","method":"dp"},
     "49": {"ayah":30,"after":"మరలిపోవలసింది నరకానికే”","method":"punct"},
     "50": {"ayah":31,"end":true,"method":"end"},

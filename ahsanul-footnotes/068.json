@@ -102,6 +102,6 @@
     "47": {"ayah":50,"end":true,"method":"end"},
     "48": {"ayah":51,"after":"పడవేసినట్లే ఉంటారు.","method":"punct"},
     "49": {"ayah":51,"after":"ఇతడు పిచ్చివాడే”","method":"punct"},
-    "50": {"ayah":52,"after":"నిజానికి","method":"approx","review":true}
+    "50": {"ayah":52,"after":"ఆసాంతం హితబోధిని.","method":"manual"}
   }
 }

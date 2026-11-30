@@ -48,7 +48,7 @@
     "18": {"ayah":20,"end":true,"method":"end"},
     "19": {"ayah":21,"after":"సరైనది) కాదు.","method":"punct"},
     "20": {"ayah":22,"after":"సమేతంగా ఏతెంచినపుడు","method":"dp"},
-    "21": {"ayah":23,"after":"జ్ఞానోదయం అవుతుంది","method":"approx","review":true},
+    "21": {"ayah":23,"after":"సైతం తేబడిననాడు","method":"manual"},
     "22": {"ayah":23,"end":true,"method":"end"},
     "23": {"ayah":24,"after":"ఎంత బావుండేది!”","method":"punct"},
     "24": {"ayah":26,"end":true,"method":"end"},

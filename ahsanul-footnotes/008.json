@@ -133,7 +133,7 @@
     "21": {"ayah":16,"end":true,"method":"end"},
     "22": {"ayah":17,"after":"వాళ్ళను చంపాడు.","method":"punct"},
     "23": {"ayah":17,"after":"నువ్వు కాదు.","method":"punct"},
-    "24": {"ayah":17,"after":"అల్లాహ్‌ దాన్ని","method":"approx","review":true},
+    "24": {"ayah":17,"after":"మంచి ప్రతిఫలం ఇచ్చేందుకు","method":"manual"},
     "25": {"ayah":18,"end":true,"method":"end"},
     "26": {"ayah":19,"after":"ముందుకు వచ్చేసింది.","method":"punct"},
     "27": {"ayah":21,"after":"“మేము విన్నాము”","method":"punct"},

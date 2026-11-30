@@ -52,8 +52,8 @@
     "21": {"ayah":10,"after":"విధంగానూ ఆదుకోలేకపోయారు.","method":"punct"},
     "22": {"ayah":10,"after":"మీరూ పోయిపడండి”","method":"punct"},
     "23": {"ayah":11,"after":"ఉదాహరణను ఇస్తున్నాడు.","method":"punct"},
-    "24": {"ayah":12,"end":true,"method":"approx","review":true},
-    "25": {"ayah":12,"end":true,"method":"approx","review":true},
-    "26": {"ayah":12,"end":true,"method":"approx","review":true}
+    "24": {"ayah":12,"after":"ఉదాహరిస్తున్నాడు).","method":"manual"},
+    "25": {"ayah":12,"after":"ప్రభువు వచనాలను,","method":"manual"},
+    "26": {"ayah":12,"end":true,"method":"approx"}
   }
 }

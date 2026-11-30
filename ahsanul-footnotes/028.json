@@ -204,7 +204,7 @@
     "31": {"ayah":15,"after":"పెడదారి పట్టించేవాడు”","method":"punct"},
     "32": {"ayah":16,"after":"నన్ను క్షమించు”","method":"punct"},
     "33": {"ayah":17,"after":"నేరస్థునికీ సహాయపడను”","method":"punct"},
-    "34": {"ayah":18,"after":"నలువైపులా పరికిస్తూ","method":"approx","review":true},
+    "34": {"ayah":18,"after":"మూసా భయపడుతూనే","method":"manual"},
     "35": {"ayah":18,"after":"తప్పినవాడిలా ఉన్నావు”","method":"punct"},
     "36": {"ayah":19,"after":"వ్యక్తిని పట్టుకోబోతుండగా,","method":"punct"},
     "37": {"ayah":19,"end":true,"method":"end"},

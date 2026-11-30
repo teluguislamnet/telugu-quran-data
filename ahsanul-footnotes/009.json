@@ -387,7 +387,7 @@
     "181": {"ayah":120,"after":"వారికి తగదు.","method":"punct"},
     "182": {"ayah":120,"after":"దాహం అయినా,","method":"punct"},
     "183": {"ayah":120,"after":"వారు సాగిపోయినా,","method":"punct"},
-    "184": {"ayah":120,"after":"సత్కార్యం లిఖించబడుతుంది","method":"approx","review":true},
+    "184": {"ayah":120,"after":"శత్రువుల సంగతి చూసుకున్నా","method":"manual"},
     "185": {"ayah":121,"after":"లోయను దాటివెళ్ళినా","method":"words"},
     "186": {"ayah":122,"after":"భయబోధ చేయాల్సింది.","method":"punct"},
     "187": {"ayah":123,"after":"ఉన్న అవిశ్వాసులతో","method":"dp"},

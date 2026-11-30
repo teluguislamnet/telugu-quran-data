@@ -480,7 +480,7 @@
     "213": {"ayah":169,"after":"గ్రంథాన్ని పొందారు.","method":"punct"},
     "214": {"ayah":169,"after":"సంపదను తీసుకుంటున్నారు.","method":"punct"},
     "215": {"ayah":169,"after":"తప్పకుండా క్షమించబడతాము”","method":"punct"},
-    "216": {"ayah":169,"after":"ప్రమాణం వారి","method":"approx","review":true},
+    "216": {"ayah":169,"after":"మరోమాట చెప్పకూడదని","method":"manual"},
     "217": {"ayah":169,"after":"స్వయంగా చదివారు.","method":"punct"},
     "218": {"ayah":170,"end":true,"method":"end"},
     "219": {"ayah":171,"after":"(ముత్తఖీన్‌) అవుతారు”","method":"punct"},

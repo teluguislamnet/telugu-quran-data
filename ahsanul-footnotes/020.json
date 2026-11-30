@@ -155,7 +155,7 @@
     "29": {"ayah":40,"after":"మధ్య గడిపావు.","method":"punct"},
     "30": {"ayah":40,"end":true,"method":"end"},
     "31": {"ayah":42,"end":true,"method":"end"},
-    "32": {"ayah":44,"after":"లేదా భయపడవచ్చు","method":"approx","review":true},
+    "32": {"ayah":44,"after":"కాస్త మృదువుగా మాట్లాడండి","method":"manual"},
     "33": {"ayah":46,"end":true,"method":"end"},
     "34": {"ayah":47,"end":true,"method":"end"},
     "35": {"ayah":50,"after":"మా ప్రభువు”","method":"words"},

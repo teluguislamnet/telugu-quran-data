@@ -306,7 +306,7 @@
     "123": {"ayah":78,"after":"పుణ్యాత్మునిలా కనబడుతున్నారు”","method":"punct"},
     "124": {"ayah":79,"after":"అన్యాయస్థులం అవుతాము”","method":"punct"},
     "125": {"ayah":80,"after":"పరస్పరం సంప్రతించుకోసాగారు.","method":"punct"},
-    "126": {"ayah":80,"after":"నా వ్యవహారంలో","method":"approx","review":true},
+    "126": {"ayah":80,"after":"అనుమతి ఇవ్వనంతవరకూ","method":"manual"},
     "127": {"ayah":80,"end":true,"method":"end"},
     "128": {"ayah":81,"after":"సాక్ష్యం ఇచ్చాము.","method":"punct"},
     "129": {"ayah":81,"end":true,"method":"end"},

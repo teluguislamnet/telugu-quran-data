@@ -143,7 +143,7 @@
     "48": {"ayah":22,"after":"బహిరంగంగానూ ఖర్చుపెడతారు.","method":"punct"},
     "49": {"ayah":22,"after":"మంచితనంతో పారద్రోలుతారు.","method":"punct"},
     "50": {"ayah":22,"end":true,"method":"end"},
-    "51": {"ayah":23,"after":"శాశ్వతంగా ఉండే","method":"approx","review":true},
+    "51": {"ayah":23,"after":"శాశ్వతంగా","method":"manual"},
     "52": {"ayah":23,"after":"సజ్జనులైనవారు కూడా","method":"dp"},
     "53": {"ayah":25,"end":true,"method":"end"},
     "54": {"ayah":26,"after":"వారికి తగ్గిస్తాడు.","method":"punct"},

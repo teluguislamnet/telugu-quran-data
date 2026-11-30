@@ -148,7 +148,7 @@
     "46": {"ayah":22,"after":"రవంత అధికారంగానీ,","method":"punct"},
     "47": {"ayah":22,"after":"వాటాగానీ లేదు.","method":"punct"},
     "48": {"ayah":22,"end":true,"method":"end"},
-    "49": {"ayah":23,"after":"ఆయన వద్ద","method":"approx","review":true},
+    "49": {"ayah":23,"after":"వారి కొరకు తప్ప","method":"manual"},
     "50": {"ayah":23,"after":"“సత్యమే పలికాడు.","method":"punct"},
     "51": {"ayah":24,"after":"లోనై ఉన్నాము”","method":"punct"},
     "52": {"ayah":26,"after":"సత్యబద్ధంగా తీర్పుచేస్తాడు.","method":"punct"},

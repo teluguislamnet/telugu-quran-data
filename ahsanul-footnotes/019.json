@@ -168,7 +168,7 @@
     "77": {"ayah":84,"end":true,"method":"end"},
     "78": {"ayah":86,"end":true,"method":"end"},
     "79": {"ayah":87,"after":"పొందినవారు తప్ప","method":"words"},
-    "80": {"ayah":90,"end":true,"method":"approx","review":true},
+    "80": {"ayah":90,"end":true,"method":"approx"},
     "81": {"ayah":93,"end":true,"method":"end"},
     "82": {"ayah":94,"end":true,"method":"end"},
     "83": {"ayah":95,"end":true,"method":"punct"},

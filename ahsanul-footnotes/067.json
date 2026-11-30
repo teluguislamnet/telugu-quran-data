@@ -90,7 +90,7 @@
     "38": {"ayah":25,"after":"ఎప్పుడు సంభవిస్తుంది?”","method":"punct"},
     "39": {"ayah":26,"after":"కే తెలుసు.","method":"punct"},
     "40": {"ayah":26,"end":true,"method":"end"},
-    "41": {"ayah":27,"after":"దగ్గరలో చూసుకున్నప్పుడు","method":"approx","review":true},
+    "41": {"ayah":27,"after":"ఆ వాగ్దానాన్ని","method":"manual"},
     "42": {"ayah":27,"after":"వికృతంగా మారిపోతాయి.","method":"punct"},
     "43": {"ayah":27,"after":"అడుగుతుండేది ఇదే”","method":"punct"},
     "44": {"ayah":28,"end":true,"method":"end"},

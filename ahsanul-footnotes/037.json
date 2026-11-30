@@ -167,7 +167,7 @@
     "50": {"ayah":72,"end":true,"method":"end"},
     "51": {"ayah":74,"after":"ఎన్నుకున్నదాసులు తప్ప.","method":"punct"},
     "52": {"ayah":75,"after":"బదులు పలుకుతామో","method":"words"},
-    "53": {"ayah":76,"after":"ఆ ఘోరమైన","method":"approx","review":true},
+    "53": {"ayah":76,"after":"అతని ఇంటివారిని","method":"manual"},
     "54": {"ayah":77,"end":true,"method":"end"},
     "55": {"ayah":78,"end":true,"method":"end"},
     "56": {"ayah":80,"end":true,"method":"end"},

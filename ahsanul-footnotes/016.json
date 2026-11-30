@@ -195,7 +195,7 @@
     "45": {"ayah":38,"end":true,"method":"end"},
     "46": {"ayah":39,"after":"స్వయంగా తెలుసుకోవటానికి","method":"dp"},
     "47": {"ayah":40,"end":true,"method":"end"},
-    "48": {"ayah":41,"after":"వలసపోయిన వారికి","method":"approx","review":true},
+    "48": {"ayah":41,"after":"వలసపోయిన వారికి","method":"approx"},
     "49": {"ayah":41,"after":"నివాసాన్ని కల్పిస్తాము.","method":"punct"},
     "50": {"ayah":41,"after":"మరింత గొప్పది.","method":"punct"},
     "51": {"ayah":43,"end":true,"method":"end"},

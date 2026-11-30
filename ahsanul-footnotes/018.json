@@ -178,7 +178,7 @@
     "29": {"ayah":20,"end":true,"method":"end"},
     "30": {"ayah":21,"after":"ప్రజలు తెలుసుకోవటానికి","method":"dp"},
     "31": {"ayah":21,"after":"ప్రజలకు తెలియజేశాము.","method":"punct"},
-    "32": {"ayah":21,"after":"ఈ వ్యవహారంలో","method":"approx","review":true},
+    "32": {"ayah":21,"after":"మరి వారేమో అప్పుడు","method":"manual"},
     "33": {"ayah":21,"after":"కట్టడం కట్టండి”","method":"punct"},
     "34": {"ayah":21,"after":"బాగా తెలుసు.","method":"punct"},
     "35": {"ayah":21,"end":true,"method":"end"},

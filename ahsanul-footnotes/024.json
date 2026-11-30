@@ -150,7 +150,7 @@
     "35": {"ayah":31,"after":"తమ భర్త","method":"words"},
     "36": {"ayah":31,"after":"తమ తండ్రి","method":"words"},
     "37": {"ayah":31,"after":"ఉండే స్త్రీలు,","method":"punct"},
-    "38": {"ayah":31,"after":"ఉద్దేశాలు లేకుండా","method":"approx","review":true},
+    "38": {"ayah":31,"after":"లేక తమ బానిసలు","method":"manual"},
     "39": {"ayah":31,"after":"ఇంకా తెలియని","method":"dp"},
     "40": {"ayah":31,"after":"తెలియని బాలురు","method":"words"},
     "41": {"ayah":31,"after":"చందాలను) కనబడనివ్వకూడదనీ,","method":"punct"},

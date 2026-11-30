@@ -80,7 +80,7 @@
     "16": {"ayah":12,"after":"కృతజ్ఞుడవై ఉండు”","method":"punct"},
     "17": {"ayah":13,"after":"భాగస్వాములను కల్పించకు.","method":"punct"},
     "18": {"ayah":13,"end":true,"method":"end"},
-    "19": {"ayah":14,"after":"గర్భంలో మోసింది","method":"approx","review":true},
+    "19": {"ayah":14,"after":"ప్రయాసకు ఓర్చుకుంటూ","method":"manual"},
     "20": {"ayah":14,"after":"ప్రయాసకు ఓర్చుకుంటూ","method":"dp"},
     "21": {"ayah":14,"after":"సంవత్సరాలు పట్టింది.","method":"punct"},
     "22": {"ayah":15,"after":"ఆదర్శంగా తీసుకో.","method":"punct"},

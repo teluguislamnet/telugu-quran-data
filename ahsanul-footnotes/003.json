@@ -319,7 +319,7 @@
     "95": {"ayah":97,"after":"రక్షణ పొందుతాడు.","method":"punct"},
     "96": {"ayah":97,"after":"అల్లాహ్‌ విధిగా","method":"words"},
     "97": {"ayah":97,"end":true,"method":"end"},
-    "98": {"ayah":99,"after":"ఉండి కూడా","method":"approx","review":true},
+    "98": {"ayah":99,"after":"మీరు సాక్షులై","method":"manual"},
     "99": {"ayah":100,"end":true,"method":"end"},
     "100": {"ayah":101,"after":"గట్టిగా పట్టుకున్నాడో","method":"dp"},
     "101": {"ayah":102,"after":"అంతగా భయపడండి.","method":"punct"},

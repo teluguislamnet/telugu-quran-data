@@ -199,7 +199,7 @@
     "86": {"ayah":83,"after":"మరేమీ కావు”","method":"punct"},
     "87": {"ayah":87,"after":"మీరెందుకు భయపడరు?”","method":"punct"},
     "88": {"ayah":88,"after":"శరణు ఇచ్చేవాడెవడో,","method":"punct"},
-    "89": {"ayah":88,"after":"ఉంటే చెప్పండి","method":"approx","review":true},
+    "89": {"ayah":88,"after":"ఏ శరణూ లభించదో","method":"manual"},
     "90": {"ayah":89,"after":"ఎలా మోసపోతున్నారు?”","method":"punct"},
     "91": {"ayah":94,"end":true,"method":"end"},
     "92": {"ayah":96,"after":"చెడును తొలగించు.","method":"punct"},

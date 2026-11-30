@@ -29,8 +29,8 @@
     "10": {"ayah":5,"end":true,"method":"end"},
     "11": {"ayah":6,"end":true,"method":"end"},
     "12": {"ayah":7,"end":true,"method":"end"},
-    "13": {"ayah":8,"after":"ప్రవహిస్తూ ఉంటాయి.","method":"punct"},
-    "14": {"ayah":8,"after":"కలకాలం ఉంటారు.","method":"punct"},
+    "13": {"ayah":8,"after":"పట్ల ప్రసన్నుడయ్యాడు.","method":"manual"},
+    "14": {"ayah":8,"after":"పట్ల సంతోషపడ్డారు.","method":"manual"},
     "15": {"ayah":8,"end":true,"method":"end"}
   }
 }

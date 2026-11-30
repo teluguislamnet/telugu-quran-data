@@ -95,7 +95,7 @@
     "38": {"ayah":36,"after":"పట్టణాలలో గాలించసాగారు.","method":"punct"},
     "39": {"ayah":37,"after":"కలిగి ఉండి","method":"dp"},
     "40": {"ayah":37,"after":"శ్రద్దగా ఆలకించి","method":"dp"},
-    "41": {"ayah":37,"after":"ఇందులో హితబోధన","method":"dp"},
+    "41": {"ayah":37,"after":"ప్రతి వ్యక్తికీ","method":"manual"},
     "42": {"ayah":39,"end":true,"method":"end"},
     "43": {"ayah":40,"after":"పవిత్రతను కొనియాడు,","method":"punct"},
     "44": {"ayah":40,"end":true,"method":"end"},

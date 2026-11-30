@@ -63,7 +63,7 @@
     "8": {"ayah":7,"end":true,"method":"end"},
     "9": {"ayah":9,"after":"చేయబడిన పట్టణాలవారు","method":"words"},
     "10": {"ayah":10,"end":true,"method":"end"},
-    "11": {"ayah":11,"after":"పెరిగిపోయినప్పుడు మేము","method":"dp"},
+    "11": {"ayah":11,"after":"ఉధృతి పెరిగిపోయినప్పుడు","method":"manual"},
     "12": {"ayah":11,"end":true,"method":"end"},
     "13": {"ayah":12,"after":"జ్ఞాపికగా చేయటానికి,","method":"punct"},
     "14": {"ayah":12,"after":"(ఎల్లకాలం) జ్ఞాపకముంచుకునేందుకు","method":"dp"},

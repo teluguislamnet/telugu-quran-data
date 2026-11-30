@@ -76,7 +76,7 @@
     "14": {"ayah":9,"after":"నాకు తెలీదు.","method":"punct"},
     "15": {"ayah":10,"after":"అహంకారం ప్రదర్శిస్తే","method":"dp"},
     "16": {"ayah":11,"end":true,"method":"end"},
-    "17": {"ayah":15,"after":"అతన్ని మోసింది.","method":"punct"},
+    "17": {"ayah":15,"after":"అతన్ని ప్రసవించింది.","method":"manual"},
     "18": {"ayah":15,"after":"కాలం పట్టింది.","method":"punct"},
     "19": {"ayah":15,"after":"ఏళ్లప్రాయానికి చేరుకున్నప్పుడు","method":"dp"},
     "20": {"ayah":15,"end":true,"method":"end"},

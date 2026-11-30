@@ -213,7 +213,7 @@
     "56": {"ayah":34,"after":"ప్రమాణాలను తీసుకువచ్చాడు.","method":"punct"},
     "57": {"ayah":34,"after":"అనుమానంతోనే ఉన్నారు.","method":"punct"},
     "58": {"ayah":34,"after":"ఆయన మరణించినపుడు,","method":"punct"},
-    "59": {"ayah":34,"after":"పంపబోడు’ అని","method":"dp"},
+    "59": {"ayah":34,"after":"ప్రవక్తనూ పంపబోడు’","method":"manual"},
     "60": {"ayah":34,"end":true,"method":"end"},
     "61": {"ayah":35,"after":"(మొండిగా) వాదిస్తారు.","method":"punct"},
     "62": {"ayah":35,"after":"ఎంతో అయిష్టకరమైనది.","method":"punct"},

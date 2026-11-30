@@ -101,7 +101,7 @@
     "46": {"ayah":22,"after":"పరివారజనులైనా సరే","method":"words"},
     "47": {"ayah":22,"after":"వారి హృదయాలలోనే!","method":"punct"},
     "48": {"ayah":22,"after":"ప్రత్యేకంగా బలపరిచాడు.","method":"punct"},
-    "49": {"ayah":22,"after":"పట్ల ప్రసన్నుడయ్యాడు.","method":"punct"},
+    "49": {"ayah":22,"after":"పట్ల సంతుష్టులయ్యారు.","method":"manual"},
     "50": {"ayah":22,"end":true,"method":"end"}
   }
 }

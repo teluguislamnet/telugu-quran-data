@@ -2,9 +2,9 @@
  "format": 1,
  "files": {
   "ahsanul-bayan.json": {
-   "version": 1,
-   "size": 2629285,
-   "sha256": "04f2ab347de7c3d9522ae9f61236a8060bfa45077ceabfd325a0e45890893a46"
+   "version": 2,
+   "size": 2629384,
+   "sha256": "136a409a4852ad93f49d0927ab45889de963f85daa1d91284324b1e03fdf6000"
   },
   "ahsanul-surah-introductions.json": {
    "version": 1,
@@ -17,54 +17,54 @@
    "sha256": "3d4e2ac9dcb793a6de3d1e6e98bbe0e369920167b95ee2e316b805a3e72fe892"
   },
   "ahsanul-footnotes/002.json": {
-   "version": 3,
-   "size": 685003,
-   "sha256": "295fce917d90917f8e7a513ab8c60045c78cb6377dfb2f4bba5daf6548234533"
+   "version": 4,
+   "size": 684984,
+   "sha256": "0678f845f98052fe18d56cc49dc75d084fe146cc813fb2cec571feef21367343"
   },
   "ahsanul-footnotes/003.json": {
-   "version": 3,
-   "size": 409263,
-   "sha256": "7c485081221ea6b358bc2dfdd0456ad85a4ca6f23cf8483d0ed40777cbc09aad"
+   "version": 4,
+   "size": 409299,
+   "sha256": "d1b6574e05288c27739dd5d4af43b7ec9cf6b687c401100efbdc3d491d6fff18"
   },
   "ahsanul-footnotes/004.json": {
-   "version": 3,
-   "size": 460887,
-   "sha256": "8deb25dbd60f3d5dcfe1613424ba35298a3000f7da0b2553c668b63e546d07fe"
+   "version": 4,
+   "size": 460969,
+   "sha256": "1b22b90471656c7a206268e6c0584ed17985fc2b8f9c8ddeaea17a5b47bc2451"
   },
   "ahsanul-footnotes/005.json": {
-   "version": 3,
-   "size": 314511,
-   "sha256": "b13d4e3c6563af240b35cc7b8c52d8f0360eb7677d938afd7e50681af5a4b7ad"
+   "version": 4,
+   "size": 314548,
+   "sha256": "ffba55bf6380690c41d63d8e4269409c5dbc0f3c3fc58ae80b92e0c5f4853e00"
   },
   "ahsanul-footnotes/006.json": {
-   "version": 2,
-   "size": 341386,
-   "sha256": "fee8effa3f2dec9756aca5e5b995f80512bffd03170ff5a68b56309654e0d238"
+   "version": 3,
+   "size": 341365,
+   "sha256": "021288c4f542f2c3b6f2f1d9bb9f934b89fbe5ba98bd9f0601c71b8020113221"
   },
   "ahsanul-footnotes/007.json": {
-   "version": 3,
-   "size": 367871,
-   "sha256": "340fea7fe4d084a2bedbbc12de59468038e282ef84fa128db1ec53f4338263d1"
+   "version": 4,
+   "size": 367861,
+   "sha256": "7c824461f588d75a7e628e3af9cd2c5fa0096ad472ed948c6c28ee18d1f2325c"
   },
   "ahsanul-footnotes/008.json": {
-   "version": 3,
-   "size": 147626,
-   "sha256": "785235de8b5b5a9bf3df66fb7d5a42f6eec4c61ce2e70a050a6bb5ba6de9de69"
+   "version": 4,
+   "size": 147687,
+   "sha256": "a86a271419489fff3b575ce4f9937d82f376a1782a82f8a828f35ee393868868"
   },
   "ahsanul-footnotes/009.json": {
-   "version": 3,
-   "size": 300908,
-   "sha256": "8333e0964b4ccca0f200ef3fd6b42d327d17170dd1d08c57ac7123312742097b"
+   "version": 4,
+   "size": 300892,
+   "sha256": "1d616a5ab7a1a8a95279d91173bec036e330a19b72a20156d95a296339c10c43"
   },
   "ahsanul-footnotes/010.json": {
-   "version": 2,
-   "size": 173457,
-   "sha256": "c95c2a514116996b8cc2916fa1466c380c570e4a0249047af824744d74078f22"
+   "version": 3,
+   "size": 173510,
+   "sha256": "267566b3dc354d422f511cbdc696fa57649a748db301183699b9f76c0f7c7408"
   },
   "ahsanul-footnotes/011.json": {
-   "version": 2,
-   "size": 194506,
-   "sha256": "f42df9812af476b0a684a9260f689b112a34f36ea45d1b26f9e7ca9616b5719b"
+   "version": 3,
+   "size": 194556,
+   "sha256": "5ac172e23cc08ed9ac3a6ba42aa7228d94b664d77e379d25a744d82f8a593759"
   },
   "ahsanul-footnotes/012.json": {
    "version": 3,
@@ -72,24 +72,24 @@
    "sha256": "ebc5f71749a05fcb552784f214c97006f4241e7a82a7c8e5ce2108ee7fc57b58"
   },
   "ahsanul-footnotes/013.json": {
-   "version": 3,
+   "version": 4,
    "size": 91927,
-   "sha256": "54ba7fdc1ac4f5284fd4de0699cbf1428f3f76201b586c2c04f8ce2b39316229"
+   "sha256": "82d38e972c32ba886ec2ba948d5cfc262c2b9fded6f4d25b499d4d2d9f033a13"
   },
   "ahsanul-footnotes/014.json": {
-   "version": 3,
-   "size": 75735,
-   "sha256": "e8224ca607bcf7bff2ebe5a5096e4aadf469e07e265cbe70e46fcc99cd0a3305"
+   "version": 4,
+   "size": 75702,
+   "sha256": "71f39611a77048883dd08aae38be9e5084931804248f964e595e82f0e8d67b29"
   },
   "ahsanul-footnotes/015.json": {
-   "version": 2,
-   "size": 71190,
-   "sha256": "9dc9155c20894b16f83b812cb6f22ac9340e4fd0c8dca7c1105ccce2943a725c"
+   "version": 3,
+   "size": 71200,
+   "sha256": "bb79ee6ea82b0df6d5e3aa208bdff19b1101b9d5d7280a030be335282b12ab21"
   },
   "ahsanul-footnotes/016.json": {
-   "version": 3,
-   "size": 181081,
-   "sha256": "2343edc43f7307a5b898024032becfa37766e6ef5fca15a64790c17d7a9ce77a"
+   "version": 4,
+   "size": 181099,
+   "sha256": "d26e9fd2e24daf961c9878feb3630bb710b74002c5af54a72ece7b3d3c4d6702"
   },
   "ahsanul-footnotes/017.json": {
    "version": 2,
@@ -97,39 +97,39 @@
    "sha256": "39a4bd334baceaad2ed66cc190cf396a491df1d4e640ab5660552f29c2569d25"
   },
   "ahsanul-footnotes/018.json": {
-   "version": 3,
-   "size": 155785,
-   "sha256": "8c54a9a040bd2a703c435f7dce2df5bb9005336aed850754be6d94eedde6e369"
+   "version": 4,
+   "size": 155789,
+   "sha256": "61f378c746888da301ee9cbcf0dc281a11345bbec367abf720b7998ee0cff9eb"
   },
   "ahsanul-footnotes/019.json": {
-   "version": 3,
-   "size": 90955,
-   "sha256": "8f497334ae0da4ab394cf8d25a50717e18fc7451ed7fce9aa6deaaec0668d003"
+   "version": 4,
+   "size": 91001,
+   "sha256": "ceee31d0d4b90e0f505cc8357e118f8187b8d0142ce9b7a1cb8d60114b3d5caa"
   },
   "ahsanul-footnotes/020.json": {
-   "version": 3,
-   "size": 132628,
-   "sha256": "a68fd3679278ea7dfab37653fa5c0c5c709ae0ef74dfe6fb94e0be6f5cff9c32"
+   "version": 4,
+   "size": 132624,
+   "sha256": "30f5791c8c29128db99f17438aca678358fc525d430202778045eccbe73a90df"
   },
   "ahsanul-footnotes/021.json": {
-   "version": 3,
-   "size": 136279,
-   "sha256": "7dc2616fbb1bf2a61d8d74cf133ef74aacd069e5c0989aabba9ad36379c17f18"
+   "version": 4,
+   "size": 136329,
+   "sha256": "2da90bcb182ffae4d401d6de34cfb4195d0f86a8213eb645b210e343bc09d8c2"
   },
   "ahsanul-footnotes/022.json": {
-   "version": 3,
-   "size": 152702,
-   "sha256": "73ee1ed02940ad352fe63799516b88817ffbe1a9b688a558a36190b4ee168cf2"
+   "version": 4,
+   "size": 152670,
+   "sha256": "83af893c5f12d7b66935170c00a0ae2401871f658aba3af0137d8253a7d02bfe"
   },
   "ahsanul-footnotes/023.json": {
-   "version": 3,
-   "size": 108440,
-   "sha256": "5eebeaff9bd7badc446367f32fd6142cc0745702dc213ece61b8e038dadbd213"
+   "version": 4,
+   "size": 108479,
+   "sha256": "8a9f5b80eb0f0832da9ab137889491af3cfdea8cfa38d072e97f2454ded16c89"
   },
   "ahsanul-footnotes/024.json": {
-   "version": 3,
-   "size": 156768,
-   "sha256": "4ba14358e99e92be5501898cf28235eb14e691d5624e6997fca8c3b571d26e0f"
+   "version": 4,
+   "size": 156820,
+   "sha256": "1b62f9a5b7ab480795c2f3602689cbf0bb9bb474d3dc32977b6a95e8eef0b04d"
   },
   "ahsanul-footnotes/025.json": {
    "version": 2,
@@ -142,9 +142,9 @@
    "sha256": "872b06b9a6847726bb03209f1dfa6ed009f3965836669a0f3a42ce74388df9c7"
   },
   "ahsanul-footnotes/027.json": {
-   "version": 2,
-   "size": 116405,
-   "sha256": "6649c9b5b0a51a0da3656c7d02fce83126621b3f79dafac7e74db120d5016e35"
+   "version": 3,
+   "size": 116411,
+   "sha256": "bc05a6a3866c76f8bdb5bfb17b03d85d57005e84a2a11004c8bb2d4ad5672156"
   },
   "ahsanul-footnotes/028.json": {
    "version": 3,
@@ -162,34 +162,34 @@
    "sha256": "0c73b7b8138a97ff5621628bada9000b6bb499de5339558412c996cef1c6cdc0"
   },
   "ahsanul-footnotes/031.json": {
-   "version": 3,
-   "size": 64728,
-   "sha256": "52c91fe08a7e47ea3df43113bbb0193f78890386492b9d4c09b3514c538eb8d5"
+   "version": 4,
+   "size": 64732,
+   "sha256": "ce02eb5212a1782967121c4c78b0cae2ec8e42dd6af67bdc601080c1bdf5d06f"
   },
   "ahsanul-footnotes/032.json": {
-   "version": 2,
-   "size": 40530,
-   "sha256": "79ef5992c5892b405da7d338bfe9762fc3d426a129e948a3902cf915f8160ac5"
+   "version": 3,
+   "size": 40529,
+   "sha256": "1d9d543b1516df339db8fd5a957b7a065fb2d98e54d2c0584709e935ba49d50d"
   },
   "ahsanul-footnotes/033.json": {
-   "version": 3,
-   "size": 179191,
-   "sha256": "4ad398bf4c160de394a57f12b59add53c57a697cd561800dbddfec56a3f35976"
+   "version": 4,
+   "size": 179218,
+   "sha256": "d98859a00535a053f2e981d143b6793c72c59d5572a4591efbc069f024ef1e2c"
   },
   "ahsanul-footnotes/034.json": {
-   "version": 3,
-   "size": 97076,
-   "sha256": "328845de5942c8b211642bb4308c6722da12bb947c92584df68899d9099aa160"
+   "version": 4,
+   "size": 97088,
+   "sha256": "dcd826b3876bb623bfdd380bd8414f2d7188229b3dbc888885279f1da1805606"
   },
   "ahsanul-footnotes/035.json": {
-   "version": 2,
-   "size": 81595,
-   "sha256": "ed1788caafe6bbd5915994f479a6f8769786bf47f31d268568e7f7e35c773dce"
+   "version": 3,
+   "size": 81577,
+   "sha256": "f717edf1744afa171efcdf7d69ccad25b9c1fbc2e3c44cc7a2b7cd5a7608fdf0"
   },
   "ahsanul-footnotes/036.json": {
-   "version": 2,
-   "size": 80761,
-   "sha256": "f0cbc66553ac7bcf98eb8cbcf4dc9d33cd92e25c63224be17944581868b8a773"
+   "version": 3,
+   "size": 80769,
+   "sha256": "784400ba8e92f41594f7d74eb74110614c7867d5bcee6631bb1ae9638fd701fe"
   },
   "ahsanul-footnotes/037.json": {
    "version": 3,
@@ -202,24 +202,24 @@
    "sha256": "3b59b9c8e1a8ba0817cac0cfef6f8329605672275f52b8ea80beec4b51afd796"
   },
   "ahsanul-footnotes/039.json": {
-   "version": 2,
-   "size": 114694,
-   "sha256": "aba9d5053ef827d938e35bce97a5e4d73c33606a3dcf9b5bf1e4ef898cde55bd"
+   "version": 3,
+   "size": 114745,
+   "sha256": "b0636c3bd4b22962c7fcc582a27272a818e6730abdeef2416421b867ee73ed1f"
   },
   "ahsanul-footnotes/040.json": {
-   "version": 2,
-   "size": 134861,
-   "sha256": "4d8152ec8b5e638968ae65c9452de0796ef153de1abeb440a8899b99af292cab"
+   "version": 3,
+   "size": 134883,
+   "sha256": "bb39d0b6f66658803a2de76d22b7d11b9ec7d6c19046bf96b5208fee4c9274e4"
   },
   "ahsanul-footnotes/041.json": {
-   "version": 3,
-   "size": 88540,
-   "sha256": "91d824d97e36cd3b1580ae635a2e56e8feab49f7dc99775b66a8f9a895952a8b"
+   "version": 4,
+   "size": 88562,
+   "sha256": "259ca7a811c2fc327c383b383973aa2b7897a5779dc0d951539ce2afb38fd393"
   },
   "ahsanul-footnotes/042.json": {
-   "version": 2,
-   "size": 87991,
-   "sha256": "72a634f16f345cd615c306d921787944ff582e6737a47daefbab8614b354b365"
+   "version": 3,
+   "size": 87987,
+   "sha256": "4bcbbc23147ff5eed6f8ff71eff1c002fc7a9389fd2bedde82c5700600906656"
   },
   "ahsanul-footnotes/043.json": {
    "version": 2,
@@ -237,29 +237,29 @@
    "sha256": "9d2af82a4da68b3ce667c9a7f94bd28dda6e40a7a7cc38d90ebc0d2244011844"
   },
   "ahsanul-footnotes/046.json": {
-   "version": 2,
-   "size": 64153,
-   "sha256": "fd8cf4f13c77e7c5cb4ae3782293bd71a683288fab9e592ee7476776cfd1b509"
+   "version": 3,
+   "size": 64169,
+   "sha256": "a56ad863571562082b007212a9252cfb6ccb907caa68814136148aa41107867c"
   },
   "ahsanul-footnotes/047.json": {
-   "version": 3,
-   "size": 62809,
-   "sha256": "675fbc61f6edcd77ddedfd0579dd6d745e049d32fc78bb18a23c558b7423928e"
+   "version": 4,
+   "size": 62770,
+   "sha256": "8b32fd0d46283223dc3cc188d9b4f4c5c2a41c8d0675ab3c03c86f286b141abb"
   },
   "ahsanul-footnotes/048.json": {
-   "version": 3,
-   "size": 70682,
-   "sha256": "4ff160426d91854a8208a77211fc65d31db470ead0cd25ff0676e8cd26c8ada7"
+   "version": 4,
+   "size": 70731,
+   "sha256": "e778d1a77c5f057657021208818e50a3736d4107cb77118111bdf33411c2a520"
   },
   "ahsanul-footnotes/049.json": {
-   "version": 2,
-   "size": 38847,
-   "sha256": "240ddbb89f7900ff10deed6fa002a1b74ff5ce47f8c756a2ea0490e513050e51"
+   "version": 3,
+   "size": 38846,
+   "sha256": "3a9f97f51f321c98430142e718035211f97bc9b2332728a4796d13f6cc4a82e9"
   },
   "ahsanul-footnotes/050.json": {
-   "version": 2,
-   "size": 41985,
-   "sha256": "64f44e757ecc5c820b25a4b90084be0a099311dcd462cb1ca20b396a081d524b"
+   "version": 3,
+   "size": 41992,
+   "sha256": "f22bd9e2cc0d69465c4981997e74418e8863c91775215e880eadc858921c1778"
   },
   "ahsanul-footnotes/051.json": {
    "version": 2,
@@ -287,19 +287,19 @@
    "sha256": "bc065a08fff5c4f6293217c0c53b5662f7831d1e1b0e9885f45c5745a599c18f"
   },
   "ahsanul-footnotes/056.json": {
-   "version": 2,
-   "size": 41152,
-   "sha256": "f5f19360c55b8e33c7c21507fbd4f0da7550b9cfb9b8921d8b940c74b49913cb"
+   "version": 3,
+   "size": 41144,
+   "sha256": "09de704a0c8ec6475227ede54d9db41b130448c0c964263a9d07601e3de79f81"
   },
   "ahsanul-footnotes/057.json": {
-   "version": 3,
-   "size": 59909,
-   "sha256": "d87d224cefbf30b1247fec3a993cef69ad69addd5ffd69c8f89b3f45749db012"
+   "version": 4,
+   "size": 59949,
+   "sha256": "f5973d8d1a334b009b4f1ae41eca5e669a47338c16724f3bf8598016f23dee23"
   },
   "ahsanul-footnotes/058.json": {
-   "version": 2,
-   "size": 51717,
-   "sha256": "2085a16d25bf7736691e20ec5905dff13276fb44cd791d358da5844999b50a10"
+   "version": 3,
+   "size": 51718,
+   "sha256": "dfd099b3f36d0b81ba5cc87623d70ab4a9d2806c81ec7dbdc3e6bb43274de989"
   },
   "ahsanul-footnotes/059.json": {
    "version": 2,
@@ -307,9 +307,9 @@
    "sha256": "8b0154c73d191364042a70844651ceecfa1636227764f7d3bacd4ff21b191c1c"
   },
   "ahsanul-footnotes/060.json": {
-   "version": 2,
-   "size": 42845,
-   "sha256": "03bcd41d39156e1652e4bc1f1034ba59ac202e4fb307d3e9ed2a7fcc92229d7a"
+   "version": 3,
+   "size": 42842,
+   "sha256": "ecd3f44a15f7003c6f5073cbdeda17d8dc525c61df9bf29af2ab5939ddd0664e"
   },
   "ahsanul-footnotes/061.json": {
    "version": 2,
@@ -342,9 +342,9 @@
    "sha256": "594c24d7d9254abaf8a5c51dfbcd61b6b8a4516dcfadfd084ff559cddb9b4d6d"
   },
   "ahsanul-footnotes/067.json": {
-   "version": 3,
-   "size": 32631,
-   "sha256": "93dbb3d3883600d321ddd3ba621254924bd3cb03fdfc1b7c197c04ab70abf151"
+   "version": 4,
+   "size": 32629,
+   "sha256": "8e0f14da5b1d5a823ff4e3de012166d3e1e40e15c346e2f51c0e61d9913306c0"
   },
   "ahsanul-footnotes/068.json": {
    "version": 3,
@@ -352,9 +352,9 @@
    "sha256": "70c084da4d571318afe940b5c51cfe2c84848bc54a532a239eda49ccffd3aca2"
   },
   "ahsanul-footnotes/069.json": {
-   "version": 2,
-   "size": 24951,
-   "sha256": "08d7b89748f68dd0dec7a29f12eef1f0e7ed6ced436957706cca889e184fbb8d"
+   "version": 3,
+   "size": 24958,
+   "sha256": "7799383834bd64bc1cce43c7e92a7f092ff6a863b6d0a9d9bc0c193cd097cedc"
   },
   "ahsanul-footnotes/070.json": {
    "version": 2,
@@ -362,9 +362,9 @@
    "sha256": "5c15553144584af2a16215919502cfbba97ace7ffdd0e8a8dee641e194b2af3c"
   },
   "ahsanul-footnotes/071.json": {
-   "version": 3,
-   "size": 27957,
-   "sha256": "2993c36788f46b7470b9caecb00d3d25e20f016a6d192dcdf66ca82e4f2217bc"
+   "version": 4,
+   "size": 27900,
+   "sha256": "6f2731fd06355b18c2fe64c57eaf58252ac15934903e0c6a5890b52346bbfc44"
   },
   "ahsanul-footnotes/072.json": {
    "version": 2,
@@ -497,9 +497,9 @@
    "sha256": "0a77a943267d4a0d9941f0b21bde62e580ca40aeb86c940735765ae179b7cee3"
   },
   "ahsanul-footnotes/098.json": {
-   "version": 2,
-   "size": 12668,
-   "sha256": "fe075ed41658804c9dc0c5a1d8f2b4b46159c3f9a73f0206e99ac48cb34572e7"
+   "version": 3,
+   "size": 12691,
+   "sha256": "a8d24da4b324a835037e8cc2ca1d3d9dcc167f51472a2b8d5cc7455ccf66f386"
   },
   "ahsanul-footnotes/099.json": {
    "version": 2,
@@ -537,9 +537,9 @@
    "sha256": "d9bcdf54485bbd2d6716cd55b45116802f134199718b47d5c7202b92b3aa5c55"
   },
   "ahsanul-footnotes/106.json": {
-   "version": 2,
-   "size": 4945,
-   "sha256": "42a59a208f6f8b252a0ad3b331de5e16fdb652c0fd5c19c8e149c0377e9ca704"
+   "version": 3,
+   "size": 4889,
+   "sha256": "0c902a530727b792c9cd392c3093a81707ca56e2382bc3f6a1869e54b4d609c5"
   },
   "ahsanul-footnotes/107.json": {
    "version": 2,

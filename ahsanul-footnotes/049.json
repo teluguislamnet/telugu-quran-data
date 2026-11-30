@@ -42,7 +42,7 @@
     "6": {"ayah":5,"after":"అయి ఉండేది.","method":"punct"},
     "7": {"ayah":5,"end":true,"method":"end"},
     "8": {"ayah":6,"after":"నిజానిజాలను నిర్ధారించుకోండి.","method":"punct"},
-    "9": {"ayah":7,"after":"ఉన్నాడనే విషయాన్ని","method":"dp"},
+    "9": {"ayah":7,"after":"బాగా తెలుసుకోండి.","method":"manual"},
     "10": {"ayah":8,"after":"అనుగ్రహం వల్ల!","method":"punct"},
     "11": {"ayah":9,"after":"సయోధ్య చేయండి.","method":"punct"},
     "12": {"ayah":9,"after":"వారితో పోరాడండి.","method":"punct"},

@@ -8,7 +8,7 @@
   ],
   "positions": {
     "2": {"ayah":2,"end":true,"method":"end"},
-    "3": {"ayah":4,"after":"ఆకలిగొన్నప్పుడు అన్నం","method":"dp"},
-    "4": {"ayah":4,"after":"అన్నం పెట్టాడు.","method":"punct"}
+    "3": {"ayah":4,"after":"అన్నం పెట్టాడు.","method":"manual"},
+    "4": {"ayah":4,"end":true,"method":"manual"}
   }
 }

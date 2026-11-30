@@ -158,7 +158,7 @@
     "71": {"ayah":71,"after":"చేసిన వాటిలో","method":"dp"},
     "72": {"ayah":71,"after":"వారికొరకు చతుష్పాదాలు","method":"dp"},
     "73": {"ayah":71,"end":true,"method":"punct"},
-    "74": {"ayah":72,"after":"లోబడి ఉండేటట్లు","method":"dp"},
+    "74": {"ayah":72,"after":"ఉండేటట్లు చేశాము.","method":"manual"},
     "75": {"ayah":73,"after":"ప్రయోజనాలు చేకూరుతున్నాయి.","method":"punct"},
     "76": {"ayah":74,"end":true,"method":"end"},
     "77": {"ayah":75,"end":true,"method":"end"},

@@ -173,7 +173,7 @@
     "61": {"ayah":42,"after":"మీరు విభేదించుకునేవారు.","method":"punct"},
     "62": {"ayah":42,"after":"ఉండడానికి గాను","method":"dp"},
     "63": {"ayah":43,"end":true,"method":"end"},
-    "64": {"ayah":44,"after":"చేసేందుకు మీరు","method":"dp"},
+    "64": {"ayah":44,"after":"పూర్తి చేసేందుకు","method":"manual"},
     "65": {"ayah":44,"after":"మిమ్మల్ని కొద్దిమందిగానే","method":"dp"},
     "66": {"ayah":45,"end":true,"method":"end"},
     "67": {"ayah":46,"end":true,"method":"end"},
@@ -199,7 +199,7 @@
     "87": {"ayah":63,"after":"మనసులను కలిపాడు.","method":"punct"},
     "88": {"ayah":65,"after":"యుద్ధానికై ప్రేరేపించు.","method":"punct"},
     "89": {"ayah":65,"after":"అవిశ్వాసులను జయిస్తారు.","method":"punct"},
-    "90": {"ayah":66,"after":"బాగా తెలుసు.","method":"punct"},
+    "90": {"ayah":66,"after":"మందిని ఓడిస్తారు.","occurrence":2,"method":"manual"},
     "91": {"ayah":66,"end":true,"method":"end"},
     "92": {"ayah":67,"after":"పరలోకాన్ని కోరుకుంటున్నాడు.","method":"punct"},
     "93": {"ayah":68,"after":"రాసి ఉండకపోతే,","method":"punct"},
@@ -215,7 +215,7 @@
     "103": {"ayah":72,"after":"మాత్రం కాదు.","method":"punct"},
     "104": {"ayah":73,"end":true,"method":"end"},
     "105": {"ayah":74,"end":true,"method":"end"},
-    "106": {"ayah":75,"after":"పోరాడారో- వారు","method":"dp"},
-    "107": {"ayah":75,"after":"కూడా మీవారే.","method":"punct"}
+    "106": {"ayah":75,"after":"కూడా మీవారే.","method":"manual"},
+    "107": {"ayah":75,"after":"ఎక్కువ సన్నిహితులు.","method":"manual"}
   }
 }

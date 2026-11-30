@@ -173,7 +173,7 @@
     "82": {"ayah":94,"end":true,"method":"end"},
     "83": {"ayah":95,"end":true,"method":"punct"},
     "84": {"ayah":96,"end":true,"method":"end"},
-    "85": {"ayah":97,"after":"నీ భాషలో","method":"dp"},
+    "85": {"ayah":97,"after":"హెచ్చరించ టానికీదీనిని","method":"manual"},
     "86": {"ayah":97,"end":true,"method":"end"},
     "87": {"ayah":98,"end":true,"method":"end"}
   }

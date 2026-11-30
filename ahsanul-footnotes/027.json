@@ -243,8 +243,8 @@
     "117": {"ayah":89,"end":true,"method":"punct"},
     "118": {"ayah":91,"after":"మైనదిగా చేశాడు.","method":"punct"},
     "119": {"ayah":92,"after":"హెచ్చరించేవాణ్ణి మాత్రమే”","method":"punct"},
-    "120": {"ayah":93,"after":"“సర్వస్తోత్రములు అల్లాహ్‌కే","method":"dp"},
-    "121": {"ayah":93,"after":"మీకు చూపిస్తాడు.","method":"punct"},
+    "120": {"ayah":93,"after":"అల్లాహ్‌కే శోభిస్తాయి.","method":"manual"},
+    "121": {"ayah":93,"after":"స్వయంగా తెలుసుకుంటారు.","method":"manual"},
     "122": {"ayah":93,"end":true,"method":"end"}
   }
 }

@@ -60,7 +60,7 @@
     "8": {"ayah":7,"end":true,"method":"end"},
     "9": {"ayah":8,"after":"బ్రద్దలైపోయినట్లే ఉంటుంది.","method":"punct"},
     "10": {"ayah":8,"after":"వారెవరూ రాలేదా?”","method":"punct"},
-    "11": {"ayah":9,"after":"లోనై ఉన్నార’ని","method":"dp"},
+    "11": {"ayah":9,"after":"లోనై ఉన్నార’","method":"manual"},
     "12": {"ayah":10,"end":true,"method":"end"},
     "13": {"ayah":11,"after":"(పాపాన్ని) ఒప్పుకుంటారు.","method":"punct"},
     "14": {"ayah":11,"end":true,"method":"end"},

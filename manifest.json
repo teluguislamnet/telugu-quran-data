@@ -2,9 +2,9 @@
  "format": 1,
  "files": {
   "ahsanul-bayan.json": {
-   "version": 3,
-   "size": 2629433,
-   "sha256": "5607620641e60e8d33aa3bb8160f5a276e63ca2006d3092773ff70067aa78ba1"
+   "version": 4,
+   "size": 2629631,
+   "sha256": "f4b05a92b2bb6c6042824347ded81e7cf4b703ba7f2fa42b93b86a85047d99e2"
   },
   "ahsanul-surah-introductions.json": {
    "version": 1,
@@ -287,9 +287,9 @@
    "sha256": "bc065a08fff5c4f6293217c0c53b5662f7831d1e1b0e9885f45c5745a599c18f"
   },
   "ahsanul-footnotes/056.json": {
-   "version": 3,
-   "size": 41144,
-   "sha256": "09de704a0c8ec6475227ede54d9db41b130448c0c964263a9d07601e3de79f81"
+   "version": 4,
+   "size": 41377,
+   "sha256": "c1cdc4a41adb2b575d487dbc7e0d844cc4802b97e206f6b96e278956b5f5d778"
   },
   "ahsanul-footnotes/057.json": {
    "version": 4,

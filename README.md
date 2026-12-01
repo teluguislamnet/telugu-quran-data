@@ -5,6 +5,7 @@ Content updates for the Telugu Quran app (`net.teluguislam.quran`), served by Gi
 | File | Contents |
 |---|---|
 | `manifest.json` | `{format, files}`: the `version`, `size` and `sha256` of each file below. The app reads this at launch. |
+| `quran-uthmani.txt` | The Tanzil Uthmani Arabic text (version 1.1, with pause marks, sajdah and rub-el-hizb signs), verbatim, as `surah|ayah|text` lines |
 | `ahsanul-bayan.json` | Every `surah:ayah` and its Ahsanul Bayan Telugu text |
 | `ahsanul-surah-introductions.json` | The 114 Surah introductions |
 | `ahsanul-footnotes/001.json` … `114.json` | Each Surah's footnotes and the ayahs they belong to |
@@ -15,6 +16,8 @@ Content updates for the Telugu Quran app (`net.teluguislam.quran`), served by Gi
 A file's version goes up only when its content changes, and the app downloads only the files that are newer than its own copy.
 
 Don't edit these files by hand. They're copied from the app repo's `assets/` with `python3 tool/data_release.py ../telugu-quran-data`.
+
+Arabic text: Tanzil Quran Text (Uthmani, version 1.1), Copyright (C) 2007-2026 Tanzil Project, Creative Commons Attribution 3.0, https://tanzil.net/docs/text_license. The file keeps Tanzil's license block.
 
 Ahsanul Bayan Telugu translation by Muhammad Azizur Rahman, published by Shanthi Margam Publication Trust, Hyderabad. Reading pages: https://teluguislam.net/ahsanul-bayan/
 

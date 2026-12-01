@@ -1,6 +1,11 @@
 {
  "format": 1,
  "files": {
+  "quran-uthmani.txt": {
+   "version": 1,
+   "size": 1384612,
+   "sha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f"
+  },
   "ahsanul-bayan.json": {
    "version": 4,
    "size": 2629631,

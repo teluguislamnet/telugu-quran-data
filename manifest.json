@@ -12,9 +12,9 @@
    "sha256": "f4b05a92b2bb6c6042824347ded81e7cf4b703ba7f2fa42b93b86a85047d99e2"
   },
   "ahsanul-surah-introductions.json": {
-   "version": 3,
-   "size": 427399,
-   "sha256": "ffce05d59480de23e71c752cf88c66a8da36c2699f476e62936a21b8c48c5357"
+   "version": 4,
+   "size": 427402,
+   "sha256": "2d53950d4624b9f8c5e03e4be5d4d51a033c209daac2b09c73c35660293b4a44"
   },
   "ahsanul-footnotes/001.json": {
    "version": 4,
@@ -402,9 +402,9 @@
    "sha256": "280938027dc2cec47095bf32fa503a651c7bfeca9fbcbc4466d945ee6adb9feb"
   },
   "ahsanul-footnotes/078.json": {
-   "version": 2,
-   "size": 29716,
-   "sha256": "de8389bd16565a664504918f9afb34bf3fc0190825cbf81a25603521bc216b9b"
+   "version": 3,
+   "size": 30000,
+   "sha256": "aea8a1bbc22a61d4f2d0bc52458099fa3a7ef151be39d1d770e95f920a1d98ee"
   },
   "ahsanul-footnotes/079.json": {
    "version": 2,

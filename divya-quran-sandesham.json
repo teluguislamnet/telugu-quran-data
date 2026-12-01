@@ -31443,7 +31443,13 @@
     "(ఓ విశ్వాసులారా!) మీరు ఏ ఖర్జూరపు చెట్లను నరికివేశారో ",
     {
       "number": 2,
-      "text": "లీనతున్: ఒక రకపు ఖర్జూరపు చెట్టు. ఏ విధంగానైతే అజ్వా, బర్నీ ఉన్నాయో."
+      "text": "లీనతున్: ఒక రకపు ఖర్జూరపు చెట్టు. ఏ విధంగానైతే అజ్వా, బర్నీ ఉన్నాయో.",
+      "bold": [
+        [
+          0,
+          8
+        ]
+      ]
     },
     " లేక ఏ ఖర్జూరపుచెట్లను వాటి వ్రేళ్ళమీద నిలబడేలా వదలిపెట్టారో, అంతా అల్లాహ్‌ ఆజ్ఞతోనే జరిగింది. మరియు ఇదంతా అవిధేయులను అవమానించటానికి జరిగిన విషయం. "
   ],
@@ -31557,7 +31563,45 @@
     "ఆయనే, అల్లాహ్‌! ఆయన తప్ప మరొక ఆరాధ్యుడు లేడు. ఆయన విశ్వ సార్వభౌముడు, పరమ పవిత్రుడు, శాంతికి మూలాధారుడు, శాంతి ప్రదాత, శరణమిచ్చేవాడు, సర్వ శక్తిమంతుడు, నిరంకుశుడు, గొప్పవాడు. వారు కల్పించే భాగస్వాములకు అల్లాహ్‌ అతీతుడు. ",
     {
       "number": 14,
-      "text": "అల్‌-మలికు (4): The Monarch, సార్వభౌముడు. చక్రవర్తి. The Sovereign, విశ్వాధిపతి, సర్వాధికారి. చూడండి, 20:114 వ్యాఖ్యానం 63.\n\nఅల్‌-ఖుద్దూసు (5): The All-Holy, పరమపవిత్రుడు. The All-Pure, పరిశుద్ధుడు, పావనుడు. ఇంకా చూడండి, 62:1.\n\nఅస్‌-సలాము (6): The All Peace, శాంతికి మూలాధారి. Author of Safety and Security, Free from all defects, imperfections, blemish or vices, సురక్షితుడు, సర్వదౌర్బల్యాలకు, బలహీనతలకు అతీతుడు.\n\nఅల్‌-మూ'మిను (7): The Giver of Peace, శాంతిప్రదాత. He who maketh mankind Secure from His punishment. శాంతిమయుడు. సకల ఆపదల, యాతనల నుండి కాపాడి ప్రశాంతిని ప్రసాదించేవాడు, భద్రతనిచ్చేవాడు.\n\nఅల్‌-ముహైమిను (8): The Ever Watchful, జాగరూకుడు. Preserver of Safety. One who determinets what is true and false, He who will faithfully perform to his servants what He has promised them. శరణమిచ్చేవాడు, సంరక్షకుడు, సత్యా- సత్యాలను పరిష్కరించే, నిర్ణయించే వాడు, తన సృష్టిని కనిపెట్టుకొని ఉండేవాడు.\n\nఅల్‌-'అ'జీ'జ్‌ (9): The All-Mighty, సర్వ శక్తిమంతుడు. చూడండి, 2:129.\n\nఅల్‌-జబ్బారు (10): The Irressoistable, నిరంకుశుడు. The Compeller of His creatures to do whatsoever He willeth, Irresistible, Insolent, Who exhalts Himself, Un-controlled, గొప్ప ప్రాబల్యం గలవాడు.\n\nఅల్‌-ముతకబ్బిరు (11): The Superb, గొప్పవాడు. The Incomarably Great, The Most Great, గొప్పదనానికి సరోవరం, మహనీయుడు, సర్వాధికుడు. ఇవి అల్లాహ్‌ (సు.త.) అత్యుత్తమ పేర్లు.\n\nసుబ్‌'హాన: The extol or celeberate or declare Thy remoteness or freedom from every Impurity or Imperfection. Or extolled be His absolute perfection. Hallowed, Exalted, Extolled, Glorified, సర్వలోపాలకు అతీతుడు, పరిశుద్ధుడు, పరమ పవిత్రుడు, పావనుడు, ప్రశంసనీయుడు, శ్లాఘింప, పొగడ, స్తుతింపదగిన వాడు. చూ. 2:32, 116, 12:108."
+      "text": "అల్‌-మలికు (4): The Monarch, సార్వభౌముడు. చక్రవర్తి. The Sovereign, విశ్వాధిపతి, సర్వాధికారి. చూడండి, 20:114 వ్యాఖ్యానం 63.\n\nఅల్‌-ఖుద్దూసు (5): The All-Holy, పరమపవిత్రుడు. The All-Pure, పరిశుద్ధుడు, పావనుడు. ఇంకా చూడండి, 62:1.\n\nఅస్‌-సలాము (6): The All Peace, శాంతికి మూలాధారి. Author of Safety and Security, Free from all defects, imperfections, blemish or vices, సురక్షితుడు, సర్వదౌర్బల్యాలకు, బలహీనతలకు అతీతుడు.\n\nఅల్‌-మూ'మిను (7): The Giver of Peace, శాంతిప్రదాత. He who maketh mankind Secure from His punishment. శాంతిమయుడు. సకల ఆపదల, యాతనల నుండి కాపాడి ప్రశాంతిని ప్రసాదించేవాడు, భద్రతనిచ్చేవాడు.\n\nఅల్‌-ముహైమిను (8): The Ever Watchful, జాగరూకుడు. Preserver of Safety. One who determinets what is true and false, He who will faithfully perform to his servants what He has promised them. శరణమిచ్చేవాడు, సంరక్షకుడు, సత్యా- సత్యాలను పరిష్కరించే, నిర్ణయించే వాడు, తన సృష్టిని కనిపెట్టుకొని ఉండేవాడు.\n\nఅల్‌-'అ'జీ'జ్‌ (9): The All-Mighty, సర్వ శక్తిమంతుడు. చూడండి, 2:129.\n\nఅల్‌-జబ్బారు (10): The Irressoistable, నిరంకుశుడు. The Compeller of His creatures to do whatsoever He willeth, Irresistible, Insolent, Who exhalts Himself, Un-controlled, గొప్ప ప్రాబల్యం గలవాడు.\n\nఅల్‌-ముతకబ్బిరు (11): The Superb, గొప్పవాడు. The Incomarably Great, The Most Great, గొప్పదనానికి సరోవరం, మహనీయుడు, సర్వాధికుడు. ఇవి అల్లాహ్‌ (సు.త.) అత్యుత్తమ పేర్లు.\n\nసుబ్‌'హాన: The extol or celeberate or declare Thy remoteness or freedom from every Impurity or Imperfection. Or extolled be His absolute perfection. Hallowed, Exalted, Extolled, Glorified, సర్వలోపాలకు అతీతుడు, పరిశుద్ధుడు, పరమ పవిత్రుడు, పావనుడు, ప్రశంసనీయుడు, శ్లాఘింప, పొగడ, స్తుతింపదగిన వాడు. చూ. 2:32, 116, 12:108.",
+      "bold": [
+        [
+          0,
+          28
+        ],
+        [
+          125,
+          171
+        ],
+        [
+          228,
+          257
+        ],
+        [
+          415,
+          464
+        ],
+        [
+          602,
+          639
+        ],
+        [
+          900,
+          953
+        ],
+        [
+          970,
+          1007
+        ],
+        [
+          1166,
+          1209
+        ],
+        [
+          1334,
+          1344
+        ]
+      ]
     },
     " "
   ],
@@ -31565,7 +31609,25 @@
     "ఆయనే, అల్లాహ్‌! విశ్వ సృష్టికర్త, ప్రతి దానిని సృజించేవాడు మరియు రూపాలను తీర్చిదిద్దేవాడు. ఆయనకు సర్వశ్రేష్ఠమైన పేర్లున్నాయి. ",
     {
       "number": 15,
-      "text": "అల్‌-'ఖాలిఖు (12): The Creater of all things. సృష్టికర్త. చూడండి, 6:102.\n\nఅల్‌-బారిఉ' (13): The Marker, విశ్వ నిర్మాత. ఎట్టి పోలిక, సామ్యం లేకుండా ప్రతిదానిని సృజించేవాడు. లేమి నుండి ఉనికిలోకి తెచ్చేవాడు. చూడండి, 2:54.\n\nఅల్‌-ము'సవ్విరు (14): The Fashioner, of all existing things, రూపమిచ్చేవాడు. తాను కోరిన విధంగా తన సృష్టి రూపాన్ని తీర్చిదిద్దేవాడు. చూడండి, 3:6\n\nఅల్‌-'హకీము (47): The All Wise, మహా వివేకవంతుడు. Posseing knowledge or Science, Omniscient, వివేచనాపరుడు. చూడండి, 2:32. ఇంకా చూడండి, 7:180. ఇవి అల్లాహ్‌ (సు.త.) అత్యుత్తమ పేర్లు."
+      "text": "అల్‌-'ఖాలిఖు (12): The Creater of all things. సృష్టికర్త. చూడండి, 6:102.\n\nఅల్‌-బారిఉ' (13): The Marker, విశ్వ నిర్మాత. ఎట్టి పోలిక, సామ్యం లేకుండా ప్రతిదానిని సృజించేవాడు. లేమి నుండి ఉనికిలోకి తెచ్చేవాడు. చూడండి, 2:54.\n\nఅల్‌-ము'సవ్విరు (14): The Fashioner, of all existing things, రూపమిచ్చేవాడు. తాను కోరిన విధంగా తన సృష్టి రూపాన్ని తీర్చిదిద్దేవాడు. చూడండి, 3:6\n\nఅల్‌-'హకీము (47): The All Wise, మహా వివేకవంతుడు. Posseing knowledge or Science, Omniscient, వివేచనాపరుడు. చూడండి, 2:32. ఇంకా చూడండి, 7:180. ఇవి అల్లాహ్‌ (సు.త.) అత్యుత్తమ పేర్లు.",
+      "bold": [
+        [
+          0,
+          30
+        ],
+        [
+          74,
+          118
+        ],
+        [
+          220,
+          255
+        ],
+        [
+          364,
+          381
+        ]
+      ]
     },
     " ఆకాశాలలో మరియు భూమిలో ఉన్న సమస్తమూ, ఆయన పవిత్రతను కొనియాడుతూ ఉంటాయి. మరియు ఆయనే సర్వ శక్తిమంతుడు, మహా వివేకవంతుడు. "
   ],

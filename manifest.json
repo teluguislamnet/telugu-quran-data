@@ -12,14 +12,14 @@
    "sha256": "f4b05a92b2bb6c6042824347ded81e7cf4b703ba7f2fa42b93b86a85047d99e2"
   },
   "ahsanul-surah-introductions.json": {
-   "version": 1,
-   "size": 426205,
-   "sha256": "004c1dbc08e3fbe418a973e8fd9dd01ac1729f720ee7ad6905f0a55ab2aabcaf"
+   "version": 2,
+   "size": 427408,
+   "sha256": "5ebed4be5d4078d80bcea6e2a84444e9f3b86c838fbacf8ab9bd18b539464fa9"
   },
   "ahsanul-footnotes/001.json": {
-   "version": 2,
-   "size": 34585,
-   "sha256": "3d4e2ac9dcb793a6de3d1e6e98bbe0e369920167b95ee2e316b805a3e72fe892"
+   "version": 3,
+   "size": 34907,
+   "sha256": "2f6d2e73f98777e2f42b49810e05a63be3b762424b8d374e64215dd55e1b8ce1"
   },
   "ahsanul-footnotes/002.json": {
    "version": 5,
@@ -587,9 +587,9 @@
    "sha256": "09e741ab6354ffad5fbe458913ae9c12e72906d4d558123f2da5e6939b556337"
   },
   "divya-quran-sandesham.json": {
-   "version": 1,
-   "size": 4192052,
-   "sha256": "3bba7363a2b09ceb95a68f2d696260a31da2ca604c23c0156d24445c5610d646"
+   "version": 2,
+   "size": 4193409,
+   "sha256": "cdab189582380b94f9566c7db784a06f16d944e7ac77dfc449d3843b03eb6fe7"
   },
   "divya-surah-introductions.json": {
    "version": 1,

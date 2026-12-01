@@ -32,9 +32,9 @@
    "sha256": "eac788ce74a6173e68d162a1ac5540e96ea4ca74414f724cec387e68db3d0fd1"
   },
   "ahsanul-footnotes/004.json": {
-   "version": 5,
+   "version": 6,
    "size": 462678,
-   "sha256": "0c804662c6db9b9e01f5b2ceeafb8dcfebc94d1c997df4784eb4900c8f8f0907"
+   "sha256": "3b28ea60baee9a2ab88efc78c36fdd6496331fff2d51f7b7085dc471ea880878"
   },
   "ahsanul-footnotes/005.json": {
    "version": 5,
@@ -72,9 +72,9 @@
    "sha256": "b95c5dad935142169eeb68eae5636781ce1e7ab372c4d7e1e6044b16db788144"
   },
   "ahsanul-footnotes/012.json": {
-   "version": 3,
-   "size": 175169,
-   "sha256": "ebc5f71749a05fcb552784f214c97006f4241e7a82a7c8e5ce2108ee7fc57b58"
+   "version": 5,
+   "size": 175584,
+   "sha256": "176c930f298240305c20e03b1646ded10d4438a6634e9ae41c6c7579c790733c"
   },
   "ahsanul-footnotes/013.json": {
    "version": 4,

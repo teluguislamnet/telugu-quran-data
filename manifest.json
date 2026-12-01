@@ -17,14 +17,14 @@
    "sha256": "5ebed4be5d4078d80bcea6e2a84444e9f3b86c838fbacf8ab9bd18b539464fa9"
   },
   "ahsanul-footnotes/001.json": {
-   "version": 3,
-   "size": 34907,
-   "sha256": "2f6d2e73f98777e2f42b49810e05a63be3b762424b8d374e64215dd55e1b8ce1"
+   "version": 4,
+   "size": 34910,
+   "sha256": "f6207129ca0a18e623d25e98b4778de4d049ad8a4f45a7dbcb83a3a3b0ca661e"
   },
   "ahsanul-footnotes/002.json": {
-   "version": 5,
-   "size": 684994,
-   "sha256": "02aa07657e33e0da48647795c35ecd71bca095b3c7d618cafc6185dea60dfbf8"
+   "version": 6,
+   "size": 686479,
+   "sha256": "1798c45ecbabdaab899fa96a719518a15ed7538b6540dcc60ae2147f9742828c"
   },
   "ahsanul-footnotes/003.json": {
    "version": 5,

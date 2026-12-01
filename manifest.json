@@ -587,9 +587,9 @@
    "sha256": "ccea80b2944ca84669ea2823772ba59afa08e87d37cf4dbb180c099f86eca493"
   },
   "divya-quran-sandesham.json": {
-   "version": 101,
-   "size": 4230498,
-   "sha256": "153a37b4420f29e98d70102c7b750e1c79faa8e91c38af0fd727480bb6b7fa63"
+   "version": 102,
+   "size": 4230639,
+   "sha256": "f548e8c55e413386015fdf84576ad0fc9507e1fd251f7ed652505ca912a0e6cf"
   },
   "divya-surah-introductions.json": {
    "version": 1,

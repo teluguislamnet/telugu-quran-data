@@ -7,9 +7,9 @@
    "sha256": "4b91f9e6e8ac645d039e4ed85b3be492e795232a31cd22d668ac58238722e26f"
   },
   "ahsanul-bayan.json": {
-   "version": 5,
-   "size": 2631402,
-   "sha256": "7339cd4ca90d109f4dabc3352e10130b61c1f92c6a88cabda56b87ebee6ed7f5"
+   "version": 6,
+   "size": 2630812,
+   "sha256": "d82cbcd0c74d8e34afcb4c93185f948db051bb389e177727ac96e914eb1978fe"
   },
   "ahsanul-surah-introductions.json": {
    "version": 6,
@@ -22,9 +22,9 @@
    "sha256": "c94a6256707fb626c99e992c971945becbe9bd1a91287f4a0a539f6296ac5107"
   },
   "ahsanul-footnotes/002.json": {
-   "version": 10,
-   "size": 696517,
-   "sha256": "6f4c28cf8d23b918eef00e2585d284b9f89743572783ec7576290f0687cf71f4"
+   "version": 11,
+   "size": 696511,
+   "sha256": "a1b2893911f23a83752e453af4f2a9876c3f0ccd265bec40bd85ca882738ad31"
   },
   "ahsanul-footnotes/003.json": {
    "version": 11,
@@ -37,9 +37,9 @@
    "sha256": "b5a6984d6f643a36766cd83784a3c4df0471d8ee9e1cd883348e84d590f13a6e"
   },
   "ahsanul-footnotes/005.json": {
-   "version": 10,
-   "size": 322252,
-   "sha256": "6546b15707419a42b9fc9d198e97b825bc16cc403613ac2067877e3b2ef68461"
+   "version": 11,
+   "size": 322250,
+   "sha256": "57f77aca9d245a84390936f116d75b377a646685ed8f4787a520de78c190127d"
   },
   "ahsanul-footnotes/006.json": {
    "version": 9,
@@ -52,9 +52,9 @@
    "sha256": "d7fb27f5fd4da4d7a8ef1531f2d7d91fbe034c3b4d44b0d862a8904a02d5b2cc"
   },
   "ahsanul-footnotes/008.json": {
-   "version": 9,
-   "size": 151063,
-   "sha256": "275d0d23d6242a0611f2674450e9868c580114282bc40398bc6579b46d82ab7d"
+   "version": 10,
+   "size": 151061,
+   "sha256": "5a62f31b4c8c66c8f679f97378dbe7d7f2eb47bc3a251f49e43ad8e31cafdfcf"
   },
   "ahsanul-footnotes/009.json": {
    "version": 10,
@@ -92,9 +92,9 @@
    "sha256": "ca1ed1bc31e246b695fceb69714ea9cde01ea7390f0ba876d5c4dc11672a0cfe"
   },
   "ahsanul-footnotes/016.json": {
-   "version": 9,
-   "size": 184235,
-   "sha256": "38ac88fda952dca6aaad35c95e0594fa09db67e39d393ceed63e0e24d269bb80"
+   "version": 10,
+   "size": 184233,
+   "sha256": "f00ed45f88a8424bc41a99a253c1c4ae0496ae3a27341cc56c1de8f4bf673b25"
   },
   "ahsanul-footnotes/017.json": {
    "version": 6,
@@ -132,9 +132,9 @@
    "sha256": "2c95a826ee6225f1a060aa378cd24e63ca479db48add73f8283427884cad228a"
   },
   "ahsanul-footnotes/024.json": {
-   "version": 9,
-   "size": 161255,
-   "sha256": "b09a8070d4ae37382f98eb08738baedce9c1fcf0f24c19ca2baae2fda118ecb5"
+   "version": 10,
+   "size": 161253,
+   "sha256": "76f109228c6b0bc6381b61efa4e1715e5554e9994cb9f3d0c42103c9defc93df"
   },
   "ahsanul-footnotes/025.json": {
    "version": 7,
@@ -167,9 +167,9 @@
    "sha256": "292cc5c2b109682d9745cea4081e370623d5fcb2ada7ee1d0e88b629f3b9b2f7"
   },
   "ahsanul-footnotes/031.json": {
-   "version": 7,
-   "size": 65625,
-   "sha256": "952a44baa363d75bffdc182a2e3dfdec9a28fe5b5160bc9686bd1afdcd00588b"
+   "version": 8,
+   "size": 65623,
+   "sha256": "fed7e5e813a7810c25807f2a530bd05391714768fe016d76d32b69e07374081e"
   },
   "ahsanul-footnotes/032.json": {
    "version": 8,
@@ -207,14 +207,14 @@
    "sha256": "0892a81ee6fd94f00200484b7b722f670a3aad3bca4dddd655ca8b35d0583ec5"
   },
   "ahsanul-footnotes/039.json": {
-   "version": 10,
-   "size": 117531,
-   "sha256": "d317521407f2b24bd22b6b3fce73b96f6e231e8fded64f1435b859070de9b836"
+   "version": 11,
+   "size": 117529,
+   "sha256": "56e7036c7eb2acd3b52d22ce032b0aca4692f9732276b03d8431605863e0e9a8"
   },
   "ahsanul-footnotes/040.json": {
-   "version": 9,
-   "size": 135892,
-   "sha256": "1bb298eea4b52804e86ddf88fc1bde8598d91dbd32d6cd9735dc3623cc0016b9"
+   "version": 10,
+   "size": 135890,
+   "sha256": "efe634f260bbc53506f275f6cd18ca7c89eae7a37809dd56f24cd7a34bc413b9"
   },
   "ahsanul-footnotes/041.json": {
    "version": 8,
@@ -587,14 +587,14 @@
    "sha256": "3a5ed04dafb617aac60be96d5b1a331bf46bb3b8eb52b455f9ddbf8da6014fba"
   },
   "divya-quran-sandesham.json": {
-   "version": 104,
-   "size": 4230999,
-   "sha256": "9cf74df5912ebd41b7f1739139d32efb622990ee08ac75e3ad8f59e149a824d2"
+   "version": 105,
+   "size": 4230447,
+   "sha256": "6698921684862ed2bc75d5604663be0f6c7f3c85233b5a2af5be903a5befe279"
   },
   "divya-surah-introductions.json": {
-   "version": 1,
-   "size": 149004,
-   "sha256": "549418460e6acba4103a99a4de91a0e9ff09b27d8006ce196bb94a5cded6708d"
+   "version": 2,
+   "size": 149000,
+   "sha256": "0778986c5fc566a36965537a189e4fbe5ee72b9f3776c341bd508086403fd35e"
   },
   "english-hilali-khan.json": {
    "version": 2,

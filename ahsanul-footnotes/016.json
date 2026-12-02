@@ -219,7 +219,7 @@
     "69": {"ayah":60,"end":true,"method":"end"},
     "70": {"ayah":61,"after":"మిగిలి ఉండదు.","method":"punct"},
     "71": {"ayah":61,"after":"వరకు విడుపునిస్తున్నాడు.","method":"punct"},
-    "72": {"ayah":62,"after":"అల్లాహ్‌కు కేటాయిస్తున్నారు.","method":"punct"},
+    "72": {"ayah":62,"after":"అల్లాహ్ కు కేటాయిస్తున్నారు.","method":"punct"},
     "73": {"ayah":62,"after":"అబద్ధాలు ప్రేలుతున్నాయి.","method":"punct"},
     "74": {"ayah":62,"end":true,"method":"end"},
     "75": {"ayah":63,"after":"చేసి చూపాడు.","method":"punct"},

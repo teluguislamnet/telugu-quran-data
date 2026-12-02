@@ -126,7 +126,7 @@
   "positions": {
     "2": {"ayah":2,"after":"గ్రంథాన్ని సత్యబద్ధంగా","method":"words"},
     "3": {"ayah":2,"end":true,"method":"end"},
-    "4": {"ayah":3,"after":"అల్లాహ్‌కు చెందుతుంది.","method":"punct"},
+    "4": {"ayah":3,"after":"అల్లాహ్ కు చెందుతుంది.","method":"punct"},
     "5": {"ayah":3,"after":"తోడ్పడతారని భావించి","method":"dp"},
     "6": {"ayah":3,"after":"(స్వయంగా) చేస్తాడు.","method":"punct"},
     "7": {"ayah":3,"end":true,"method":"end"},

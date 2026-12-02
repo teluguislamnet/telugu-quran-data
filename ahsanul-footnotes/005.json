@@ -372,7 +372,7 @@
     "178": {"ayah":110,"end":true,"method":"end"},
     "179": {"ayah":111,"after":"హవారీలకు ఆజ్ఞాపించినప్పుడు,","method":"punct"},
     "180": {"ayah":112,"after":"నుంచి దింపగలడా?”","method":"punct"},
-    "181": {"ayah":112,"after":"అల్లాహ్‌కు భయపడండి”","method":"punct"},
+    "181": {"ayah":112,"after":"అల్లాహ్ కు భయపడండి”","method":"punct"},
     "182": {"ayah":114,"after":"(పండుగ) కావాలి.","method":"punct"},
     "183": {"ayah":115,"after":"మీపై అవతరింపజేస్తాను.","method":"punct"},
     "184": {"ayah":116,"after":"ప్రజలకు చెప్పావా?”","method":"punct"},

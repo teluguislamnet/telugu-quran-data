@@ -12,6 +12,7 @@ Content updates for the Telugu Quran app (`net.teluguislam.quran`), served by Gi
 | `divya-quran-sandesham.json` | Every `surah:ayah` of Divya Quran Sandesham, with its footnotes where the book prints them |
 | `divya-surah-introductions.json` | Its 114 Surah introductions |
 | `english-hilali-khan.json` | The Noble Qur’an English translation (Hilali – Muhsin Khan): every `surah:ayah` as `[text, footnotes]` |
+| `telugu-pronunciation.json` | How every `surah:ayah` is read, in Telugu script, from *Ahsanul Bayan – Telugu Awaz* |
 
 A file's version goes up only when its content changes, and the app downloads only the files that are newer than its own copy.
 

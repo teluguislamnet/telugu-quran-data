@@ -600,6 +600,11 @@
    "version": 2,
    "size": 1672251,
    "sha256": "46eff1ff90c5fc09601ce4cd864de435ef6448c2c67b980f76bc93069e211c59"
+  },
+  "telugu-pronunciation.json": {
+   "version": 1,
+   "size": 1729403,
+   "sha256": "a213013716c54d678bd9730c77fd035f85eddd9df150049396fd6f38cbcc357a"
   }
  }
 }

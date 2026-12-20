@@ -602,9 +602,9 @@
    "sha256": "46eff1ff90c5fc09601ce4cd864de435ef6448c2c67b980f76bc93069e211c59"
   },
   "telugu-pronunciation.json": {
-   "version": 1,
-   "size": 1729403,
-   "sha256": "a213013716c54d678bd9730c77fd035f85eddd9df150049396fd6f38cbcc357a"
+   "version": 2,
+   "size": 1729286,
+   "sha256": "309497591ca29c02d1dc2106c430ab9c39bc5be76eada0a48a854895cda18742"
   }
  }
 }
